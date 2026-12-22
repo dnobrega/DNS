@@ -1,0 +1,8 @@
+:root{--bs-link-color:#006c76;--bs-link-color-rgb:0,108,118}
+body{background:#fff;color:#19354a;font-size:1.04rem;line-height:1.65}
+.navbar.bg-dark{background:#102d43!important}
+div[role=main] h1,div[role=main] h2{font-family:Georgia,serif;color:#102d43}
+div[role=main] h1{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.03em}
+div[role=main] h2{font-size:1.6rem;border-top:1px solid #cedddd;padding-top:1rem;margin-top:2rem}
+div[role=main] li{margin-bottom:.55rem}
+div[role=main] a{color:#006571;text-underline-offset:.2em}
