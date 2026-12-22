@@ -1,31 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="light">
     <head>
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         
-        <meta name="author" content="Daniel Nobrega-Siverio">
+        <meta name="author" content="Daniel Nóbrega Siverio">
         <link rel="canonical" href="https://dnobrega.github.io/DNS/sst/">
         <link rel="shortcut icon" href="../img/favicon.ico">
-        <title>SST - DNS</title>
+        <title>SST - Daniel Nóbrega-Siverio</title>
         <link href="../css/bootstrap.min.css" rel="stylesheet">
-        <link href="../css/font-awesome.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
         <link href="../css/base.css" rel="stylesheet">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/styles/github.min.css">
-
-        <script src="../js/jquery-1.10.2.min.js" defer></script>
-        <script src="../js/bootstrap.min.js" defer></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
-        <script>hljs.initHighlightingOnLoad();</script> 
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <link href="../profile.css" rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
     </head>
 
     <body>
         <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-dark">
             <div class="container">
-                <a class="navbar-brand" href="..">DNS</a>
+                <a class="navbar-brand" href="..">Daniel Nóbrega-Siverio</a>
                 <!-- Expander button -->
-                <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbar-collapse">
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
@@ -33,15 +35,24 @@
                 <div id="navbar-collapse" class="navbar-collapse collapse">
                         <!-- Main navigation -->
                         <ul class="nav navbar-nav">
-                            <li class="navitem">
-                                <a href=".." class="nav-link"></a>
+                            <li class="nav-item">
+                                <a href=".." class="nav-link">Research</a>
                             </li>
-                            <li class="dropdown">
-                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Software <b class="caret"></b></a>
+                            <li class="nav-item">
+                                <a href="../cv/" class="nav-link">CV</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../publications/" class="nav-link">Publications</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../codes/" class="nav-link">Codes</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Software</a>
                                 <ul class="dropdown-menu">
                                     
 <li>
-    <a href="../macos/" class="dropdown-item">Mac OS</a>
+    <a href="../macos/" class="dropdown-item">macOS</a>
 </li>
                                     
 <li>
@@ -57,8 +68,8 @@
 </li>
                                 </ul>
                             </li>
-                            <li class="dropdown active">
-                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Observations <b class="caret"></b></a>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle active" aria-current="page" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Observations</a>
                                 <ul class="dropdown-menu">
                                     
 <li>
@@ -70,7 +81,7 @@
 </li>
                                     
 <li>
-    <a href="../solo/" class="dropdown-item">SOLO</a>
+    <a href="../solo/" class="dropdown-item">Solar Orbiter</a>
 </li>
                                     
 <li>
@@ -78,15 +89,15 @@
 </li>
                                     
 <li>
-    <a href="./" class="dropdown-item active">SST</a>
+    <a href="./" class="dropdown-item active" aria-current="page">SST</a>
 </li>
                                 </ul>
                             </li>
                         </ul>
 
-                    <ul class="nav navbar-nav ml-auto">
+                    <ul class="nav navbar-nav ms-md-auto">
                         <li class="nav-item">
-                            <a href="#" class="nav-link" data-toggle="modal" data-target="#mkdocs_search_modal">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
                                 <i class="fa fa-search"></i> Search
                             </a>
                         </li>
@@ -101,7 +112,7 @@
                                 </a>
                             </li>
                             <li class="nav-item">
-                                <a href="https://github.com/dnobrega/DNS" class="nav-link">dnobrega/DNS</a>
+                                <a href="https://github.com/dnobrega/DNS" class="nav-link"><i class="fa-brands fa-github"></i> GitHub</a>
                             </li>
                     </ul>
                 </div>
@@ -110,45 +121,21 @@
 
         <div class="container">
             <div class="row">
-                    <div class="col-md-3"><div class="navbar-light navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
     <div class="navbar-header">
-        <button type="button" class="navbar-toggler collapsed" data-toggle="collapse" data-target="#toc-collapse" title="Table of Contents">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
             <span class="fa fa-angle-down"></span>
         </button>
     </div>
 
     
-    <div id="toc-collapse" class="navbar-collapse collapse card bg-secondary">
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
         <ul class="nav flex-column">
             
-            <li class="nav-item" data-level="1"><a href="#sst" class="nav-link">SST</a>
+            <li class="nav-item" data-bs-level="1"><a href="#swedish-1-m-solar-telescope" class="nav-link">Swedish 1-m Solar Telescope</a>
               <ul class="nav flex-column">
-            <li class="nav-item" data-level="2"><a href="#data-analysis" class="nav-link">Data analysis</a>
+            <li class="nav-item" data-bs-level="2"><a href="#compare-chromospheric-scans-across-instruments" class="nav-link">Compare chromospheric scans across instruments</a>
               <ul class="nav flex-column">
-            <li class="nav-item" data-level="3"><a href="#idl-users" class="nav-link">IDL users</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-level="3"><a href="#python" class="nav-link">Python</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-              </ul>
-            </li>
-            <li class="nav-item" data-level="2"><a href="#sst-campaigns" class="nav-link">SST Campaigns</a>
-              <ul class="nav flex-column">
-            <li class="nav-item" data-level="3"><a href="#quicklook-storage" class="nav-link">Quicklook storage</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-level="3"><a href="#scripts" class="nav-link">Scripts</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-level="3"><a href="#sst-computers" class="nav-link">SST computers</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
               </ul>
             </li>
               </ul>
@@ -158,418 +145,32 @@
 </div></div>
                     <div class="col-md-9" role="main">
 
-<h1 id="sst">SST<a class="headerlink" href="#sst" title="Permanent link">&para;</a></h1>
-<p>The Swedish 1-m Solar Telescope (SST) is a refracting solar telescope at Roque de los Muchachos Observatory, La Palma in the Canary Islands.
-The SST is capable of providing high-quality time series of spectrally resolved photospheric and chromospheric diagnostics that under excellent seeing conditions reach the diffraction limit of 0.1" over the full arcmin^2 FOV. Furthermore, the versatile CRISP instrument can provide spectro-polarimetric data that enable measurement of the magnetic field topology. In addition, the tunable filter system CHROMIS, installed in 2016, can simultaneously provide narrowband filtergrams at several wavelengths in the core of the Ca II K line (Extracted from <a href="https://ui.adsabs.harvard.edu/abs/2020A%26A...641A.146R/abstract">Rouppe et al. (2020)</a>).</p>
-<hr />
-<h4 id="sst-main-links">SST main links<a class="headerlink" href="#sst-main-links" title="Permanent link">&para;</a></h4>
-<ul>
-<li>Overview of the observation conditions at the ORM in La Palma: <a href="https://shahin.website/sst/">Shahin's website</a></li>
-<li>SST wiki of RoCS: <a href="https://wiki.uio.no/mn/astro/lapalma/">Wiki</a></li>
-<li>SST Observations Schedule: <a href="https://dubshen.astro.su.se/wiki/index.php/Observations_schedule_2021">SST Schedule</a></li>
-<li>SST Data acquisitions: <a href="https://dubshen.astro.su.se/wiki/index.php/Data_acquisitions">Data acquisitions</a></li>
-</ul>
-<h4 id="sst-literature">SST literature<a class="headerlink" href="#sst-literature" title="Permanent link">&para;</a></h4>
-<ul>
-<li>The SST telescope design and its main optical elements: <a href="https://ui.adsabs.harvard.edu/abs/2003SPIE.4853..341S/abstract">Scharmer et al. 2003a</a>.</li>
-<li>The SST adaptive optics system: <a href="https://ui.adsabs.harvard.edu/abs/2003SPIE.4853..370S/abstract">Scharmer et al. 2003a</a>.</li>
-<li>The CHROMospheric Imaging Spectrometer (CHROMIS): <a href="https://dubshen.astro.su.se/wiki/index.php/CHROMIS">CHROMIS webpage</a> </li>
-<li>The CRISP imaging spectropolarimeter: <a href="https://ui.adsabs.harvard.edu/abs/2008ApJ...689L..69S/abstract">Scharmer et al. 2008</a></li>
-<li>Upgrades of optical components and instrumentation, as well as a thorough evaluation of optical performance: <a href="https://ui.adsabs.harvard.edu/abs/2019A%26A...626A..55S/abstract">Scharmer et al. 2019</a>.</li>
-</ul>
-<hr />
-<h2 id="data-analysis">Data analysis<a class="headerlink" href="#data-analysis" title="Permanent link">&para;</a></h2>
-<p>This is a brief documentation to analyze SST data. In case of using IDL, it is necessary to have <a href="https://dnobrega.github.io/DNS/idl/#sswidl">SSWIDL</a> to use CRISPEX, and to clone the <a href="https://dnobrega.github.io/\
-DNS/">DNS</a> in order to read SST cubes. For Python users, you need
-to install <a href="https://dnobrega.github.io/DNS/python/#helita">Helita</a>.</p>
-<h3 id="idl-users">IDL users<a class="headerlink" href="#idl-users" title="Permanent link">&para;</a></h3>
-<p>Within a folder with reduced SST observations, run <code>SSWIDL</code>.</p>
-<p>Then create a string list with the names of the cube files within that folder. To that en\
-d, type
-<div class="highlight"><pre><span></span><code>fcube, f
-</code></pre></div></p>
-<p>That will give you an array <code>f</code> of files that can be fcubes (floating-point cubes) or\
- icubes (integer cubes).</p>
-<p>The following step is, e.g., to read the first cube of the list by writting
-<div class="highlight"><pre><span></span><code>cube<span class="o">=</span>lp_read(f(<span class="mi">0</span>),header<span class="o">=</span>header)
-</code></pre></div>
-You can also run a CRISPEX session by doing the following. Let's assume your list contain\
-s the following files:
-<div class="highlight"><pre><span></span><code> <span class="mi">0</span> nb_6563_08<span class="o">:</span><span class="mi">05</span><span class="o">:</span>00_aligned_3950_2017<span class="o">-</span><span class="mi">05</span><span class="o">-</span>25T08<span class="o">:</span><span class="mi">07</span><span class="o">:</span><span class="mf">37.</span>icube
- <span class="mi">1</span> nb_6563_08<span class="o">:</span><span class="mi">05</span><span class="o">:</span>00_aligned_3950_2017<span class="o">-</span><span class="mi">05</span><span class="o">-</span>25T08<span class="o">:</span><span class="mi">07</span><span class="o">:</span>37_sp.icube
- <span class="mi">2</span> hmimag_2017<span class="o">-</span><span class="mi">05</span><span class="o">-</span>25T08<span class="o">:</span><span class="mi">07</span><span class="o">:</span>37_aligned_3950_2017<span class="o">-</span><span class="mi">05</span><span class="o">-</span>25T08<span class="o">:</span><span class="mi">07</span><span class="o">:</span><span class="mf">37.</span>fcube
-</code></pre></div>
-so,
-<div class="highlight"><pre><span></span><code>crispex, f[<span class="mi">0</span>], f[<span class="mi">1</span>], refcube<span class="o">=</span>f[<span class="mi">2</span>]
-</code></pre></div>
-will start a CRISPEX session using the Halpha data together with an HMI magnetogram as re\
-ference. Please remind that the first
-file has to be an image file and the second file has to be a sp (spectral) file. They are\
- actually the same array, but
-ordered differently.</p>
-<h3 id="python">Python<a class="headerlink" href="#python" title="Permanent link">&para;</a></h3>
-<p>To read SST data using Helita, you need to import <code>lp</code>, which contains
-all the routines to manipulate SST cubes. </p>
-<p><div class="highlight"><pre><span></span><code><span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
-<span class="kn">from</span> <span class="nn">helita.io</span> <span class="kn">import</span> <span class="n">lp</span>
-<span class="kn">import</span> <span class="nn">matplotlib.pyplot</span> <span class="k">as</span> <span class="nn">plt</span>
-
-<span class="n">file</span>   <span class="o">=</span> <span class="s2">&quot;nb_6563_08:05:00_aligned_3950_2017-05-25T08:07:37.icube&quot;</span>
-<span class="n">header</span> <span class="o">=</span> <span class="n">lp</span><span class="o">.</span><span class="n">getheader</span><span class="p">(</span><span class="n">file</span><span class="p">)</span>
-<span class="n">data</span>   <span class="o">=</span> <span class="n">lp</span><span class="o">.</span><span class="n">getdata</span><span class="p">(</span><span class="n">file</span><span class="p">)</span>
-</code></pre></div>
-the data will have (nx,ny, nt*nw) dimensions, where 
-<div class="highlight"><pre><span></span><code><span class="n">nx</span>   <span class="o">=</span> <span class="n">header</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span>
-<span class="n">ny</span>   <span class="o">=</span> <span class="n">header</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span>
-<span class="n">ntnw</span> <span class="o">=</span> <span class="n">header</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span>
-</code></pre></div>
-are the x, y, time and lambda dimensions. Knowing how many scans and
-how many spectral positions are contained in the observation, you
-can reshape the data, e.g., and plot the image:
-<div class="highlight"><pre><span></span><code><span class="n">nt</span>  <span class="o">=</span> <span class="mi">240</span>
-<span class="n">nw</span>  <span class="o">=</span> <span class="mi">32</span>
-<span class="n">data</span>  <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">reshape</span><span class="p">((</span><span class="n">nx</span><span class="p">,</span> <span class="n">ny</span><span class="p">,</span> <span class="n">nt</span><span class="p">,</span> <span class="n">nw</span><span class="p">))</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">imshow</span><span class="p">(</span><span class="n">data</span><span class="p">[:,::</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="mi">180</span><span class="p">,</span><span class="mi">5</span><span class="p">]</span><span class="o">.</span><span class="n">T</span><span class="p">,</span><span class="n">cmap</span><span class="o">=</span><span class="s2">&quot;Greys_r&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
-</code></pre></div></p>
-<hr />
-<h2 id="sst-campaigns">SST Campaigns<a class="headerlink" href="#sst-campaigns" title="Permanent link">&para;</a></h2>
-<p>This documentation is not longer going to be updated since now we have a dedicated github webpage for SST with a detailed wiki:
-<a href="https://github.com/ITA-Solar/LaPalma">SST</a></p>
-<h3 id="quicklook-storage">Quicklook storage<a class="headerlink" href="#quicklook-storage" title="Permanent link">&para;</a></h3>
-<p>ITA has now a very basic web server with the purpose of providing simple access to files ment for temporary viewing - like quicklook movies. 
-We can put the SST quicklook movies at </p>
-<div class="highlight"><pre><span></span><code>/mn/stornext/d18/lapalma/quicklook/
-</code></pre></div>
-<p>which will then appear under <a href="http://tsih3.uio.no/lapalma/">http://tsih3.uio.no/lapalma/</a></p>
-<ul>
-<li><em>For example, the 14-Jun quicklook movies from the LMSAL campaign are now under   <br />
-<a href="http://tsih3.uio.no/lapalma/2020/2020-06-14/">http://tsih3.uio.no/lapalma/2020/2020-06-14/</a> <br />
- which are linked from the Oslo SST wiki:</em> 
- <a href="https://wiki.uio.no/mn/astro/lapalma/index.php/Quicklook_June_2020#Sunday_14-Jun-2020">https://wiki.uio.no/mn/astro/lapalma/index.php/Quicklook_June_2020#Sunday_14-Jun-2020</a></li>
-</ul>
-<h3 id="scripts">Scripts<a class="headerlink" href="#scripts" title="Permanent link">&para;</a></h3>
-<p>Here you can find a list of useful scripts that may help you (to see the code block, just click in the name). If you have the DNS package, all these scripts are within the scripts folder:</p>
-<details>
- <summary>Transfer all the CRISP and CHROMIS quicklook files from SST transport1 to Oslo: </summary>
- <p>
-
- <div class="highlight"><pre><span></span><code><span class="ch">#!/bin/bash</span>
-
-<span class="c1">#------------------------------------------------------------------------------------------</span>
-<span class="c1"># DATE</span>
-<span class="nv">default_date</span><span class="o">=</span><span class="sb">`</span>date +<span class="s2">&quot;%Y.%m.%d&quot;</span><span class="sb">`</span>
-<span class="nb">read</span> -p <span class="s2">&quot;Enter date with format YYYY.MM.DD (</span><span class="nv">$default_date</span><span class="s2">): &quot;</span> userdate
-: <span class="s2">&quot;</span><span class="si">${</span><span class="nv">userdate</span><span class="p">:=</span><span class="nv">$default_date</span><span class="si">}</span><span class="s2">&quot;</span>
-<span class="nv">year</span><span class="o">=</span><span class="si">${</span><span class="nv">userdate</span><span class="p">:</span><span class="nv">0</span><span class="p">:</span><span class="nv">4</span><span class="si">}</span>
-<span class="nv">month</span><span class="o">=</span><span class="si">${</span><span class="nv">userdate</span><span class="p">:</span><span class="nv">5</span><span class="p">:</span><span class="nv">2</span><span class="si">}</span>
-<span class="nv">day</span><span class="o">=</span><span class="si">${</span><span class="nv">userdate</span><span class="p">:</span><span class="nv">8</span><span class="p">:</span><span class="nv">2</span><span class="si">}</span>
-<span class="c1">#------------------------------------------------------------------------------------------</span>
-
-<span class="c1">#------------------------------------------------------------------------------------------</span>
-<span class="c1"># LOCATION OF THE QUICKLOOK MOVIES</span>
-<span class="nv">crisp_folder</span><span class="o">=</span><span class="s2">&quot;/scratch/obs/</span><span class="nv">$userdate</span><span class="s2">/CRISP/quicklook/&quot;</span>
-<span class="nv">chromis_folder</span><span class="o">=</span><span class="s2">&quot;/scratch/obs/</span><span class="nv">$userdate</span><span class="s2">/CHROMIS/quicklook/&quot;</span>
-<span class="nb">echo</span> <span class="s2">&quot;Preparing to transfer quicklook files from the following folders: &quot;</span>
-<span class="nb">echo</span> <span class="nv">$crisp_folder</span>
-<span class="nb">echo</span> <span class="nv">$chromis_folder</span>
-<span class="c1">#------------------------------------------------------------------------------------------</span>
-
-<span class="c1">#------------------------------------------------------------------------------------------</span>
-<span class="c1"># OSLO DESTINATION</span>
-<span class="nv">default_folder</span><span class="o">=</span><span class="s2">&quot;/mn/stornext/d18/lapalma/quicklook/</span><span class="nv">$year</span><span class="s2">/</span><span class="nv">$year</span><span class="s2">-</span><span class="nv">$month</span><span class="s2">-</span><span class="nv">$day</span><span class="s2">/&quot;</span>
-<span class="nb">read</span> -p <span class="s2">&quot;Enter destination at ITA (</span><span class="nv">$default_folder</span><span class="s2">): &quot;</span> ita_folder
-: <span class="s2">&quot;</span><span class="si">${</span><span class="nv">ita_folder</span><span class="p">:=</span><span class="nv">$default_folder</span><span class="si">}</span><span class="s2">&quot;</span>
-<span class="c1">#------------------------------------------------------------------------------------------</span>
-
-<span class="c1">#------------------------------------------------------------------------------------------</span>
-<span class="c1"># OSLO USER</span>
-<span class="nv">default_user</span><span class="o">=</span>desiveri
-<span class="nb">read</span> -p <span class="s2">&quot;Enter your UiO username (</span><span class="nv">$default_user</span><span class="s2">): &quot;</span> username
-: <span class="s2">&quot;</span><span class="si">${</span><span class="nv">username</span><span class="p">:=</span><span class="nv">$default_user</span><span class="si">}</span><span class="s2">&quot;</span>
-<span class="c1">#------------------------------------------------------------------------------------------</span>
-
-<span class="c1">#------------------------------------------------------------------------------------------</span>
-<span class="c1"># RSYNC TO OSLO</span>
-rsync -avzP <span class="se">\</span>
-      --prune-empty-dirs <span class="se">\</span>
-      <span class="nv">$crisp_folder</span> <span class="nv">$chromis_folder</span> <span class="se">\</span>
-      --rsync-path<span class="o">=</span><span class="s2">&quot;mkdir -p </span><span class="nv">$ita_folder</span><span class="s2"> &amp;&amp; rsync&quot;</span> <span class="se">\</span>
-      <span class="nv">$username</span>@tsih.uio.no:<span class="nv">$ita_folder</span>
-<span class="c1">#------------------------------------------------------------------------------------------</span>
-</code></pre></div>
- </p>
-</details>
-<p><br/></p>
-<details>
- <summary>Combine CHROMIS quicklook movies and images:</summary>
- <p>
-
- <div class="highlight"><pre><span></span><code><span class="ch">#!/bin/bash</span>
-<span class="nv">quickfile1</span><span class="o">=</span><span class="nv">$1</span>
-<span class="nv">quickfile2</span><span class="o">=</span><span class="nv">$2</span>
-<span class="nv">image_format</span><span class="o">=</span>.jpg
-<span class="nv">movie_format</span><span class="o">=</span>.mov
-
-<span class="nv">temp</span><span class="o">=</span>*<span class="nv">$quickfile1</span>*<span class="nv">$image_format</span>
-<span class="nv">header</span><span class="o">=</span><span class="k">$(</span> <span class="nb">echo</span> <span class="nv">$temp</span> <span class="p">|</span> sed -e <span class="s1">&#39;s/\(quick_...................\).*/\1/&#39;</span><span class="k">)</span>
-<span class="nv">image</span><span class="o">=</span><span class="nv">$header</span><span class="s2">&quot;</span><span class="si">${</span><span class="nv">jj</span><span class="p">//:</span><span class="si">}</span><span class="s2">&quot;</span><span class="nv">$image_format</span> 
-<span class="nv">movie</span><span class="o">=</span><span class="nv">$header</span><span class="s2">&quot;</span><span class="si">${</span><span class="nv">jj</span><span class="p">//:</span><span class="si">}</span><span class="s2">&quot;</span><span class="nv">$movie_format</span>
-<span class="nv">ysize</span><span class="o">=</span><span class="k">$(</span>ffprobe -v error -select_streams v:0 -show_entries <span class="nv">stream</span><span class="o">=</span>height -of <span class="nv">csv</span><span class="o">=</span><span class="nv">s</span><span class="o">=</span>x:p<span class="o">=</span><span class="m">0</span> *<span class="nv">$quickfile1</span>*<span class="nv">$image_format</span><span class="k">)</span>
-
-<span class="nb">echo</span> <span class="s2">&quot;---------------------------------------------------------------------&quot;</span>
-<span class="nb">echo</span> <span class="s2">&quot;Creating </span><span class="nv">$image</span><span class="s2">&quot;</span>
-ffmpeg -i *<span class="nv">$quickfile1</span>*<span class="nv">$image_format</span> -i <span class="se">\</span>
-          *<span class="nv">$quickfile2</span>*<span class="nv">$image_format</span>    <span class="se">\</span>
-      -q:v <span class="m">1</span> -filter_complex <span class="nv">vstack</span><span class="o">=</span><span class="nv">inputs</span><span class="o">=</span><span class="m">2</span> <span class="nv">$image</span> <span class="se">\</span>
-   -hide_banner -loglevel error
-<span class="nb">echo</span> <span class="s2">&quot;---------------------------------------------------------------------&quot;</span>
-<span class="nb">echo</span> <span class="s2">&quot;Creating </span><span class="nv">$movie</span><span class="s2">&quot;</span>
-ffmpeg -i *<span class="nv">$quickfile1</span>*<span class="nv">$movie_format</span> -i <span class="se">\</span>
-          *<span class="nv">$quickfile2</span>*<span class="nv">$movie_format</span>    <span class="se">\</span>
-          -filter_complex <span class="nv">vstack</span><span class="o">=</span><span class="nv">inputs</span><span class="o">=</span><span class="m">2</span> <span class="se">\</span>
-          <span class="nv">$movie</span> <span class="se">\</span>
-   -hide_banner -loglevel error
-</code></pre></div>
- </p>
-</details>
-<p><br/></p>
-<details>
- <summary>Combine CRISP quicklook movies and images:</summary>
- <p>
-
- <div class="highlight"><pre><span></span><code><span class="ch">#!/bin/bash</span>
-<span class="nv">quickfile1</span><span class="o">=</span><span class="nv">$1</span>
-<span class="nv">quickfile2</span><span class="o">=</span><span class="nv">$2</span>
-<span class="nv">quickfile3</span><span class="o">=</span><span class="nv">$3</span>
-<span class="nv">image_format</span><span class="o">=</span>.jpg
-<span class="nv">movie_format</span><span class="o">=</span>.mov
-
-<span class="nv">temp</span><span class="o">=</span>*<span class="nv">$quickfile1</span>*<span class="nv">$image_format</span>
-<span class="nv">header</span><span class="o">=</span><span class="k">$(</span> <span class="nb">echo</span> <span class="nv">$temp</span> <span class="p">|</span> sed -e <span class="s1">&#39;s/\(quick_...................\).*/\1/&#39;</span><span class="k">)</span>
-<span class="nv">image</span><span class="o">=</span><span class="nv">$header</span><span class="s2">&quot;</span><span class="si">${</span><span class="nv">jj</span><span class="p">//:</span><span class="si">}</span><span class="s2">&quot;</span><span class="nv">$image_format</span> 
-<span class="nv">movie</span><span class="o">=</span><span class="nv">$header</span><span class="s2">&quot;</span><span class="si">${</span><span class="nv">jj</span><span class="p">//:</span><span class="si">}</span><span class="s2">&quot;</span><span class="nv">$movie_format</span>
-<span class="nb">echo</span> <span class="s2">&quot;---------------------------------------------------------------------&quot;</span>
-<span class="nb">echo</span> <span class="s2">&quot;Creating </span><span class="nv">$image</span><span class="s2">&quot;</span>
-ffmpeg -i *<span class="nv">$quickfile1</span>*<span class="nv">$image_format</span> -i <span class="se">\</span>
-          *<span class="nv">$quickfile2</span>*<span class="nv">$image_format</span> -i <span class="se">\</span>
-          *<span class="nv">$quickfile3</span>*<span class="nv">$image_format</span>      <span class="se">\</span>
-          -q:v <span class="m">1</span> -filter_complex <span class="nv">hstack</span><span class="o">=</span><span class="nv">inputs</span><span class="o">=</span><span class="m">3</span> <span class="nv">$image</span> <span class="se">\</span>
-   -hide_banner -loglevel error
-<span class="nb">echo</span> <span class="s2">&quot;---------------------------------------------------------------------&quot;</span>
-<span class="nb">echo</span> <span class="s2">&quot;Creating </span><span class="nv">$movie</span><span class="s2">&quot;</span>
-ffmpeg -i *<span class="nv">$quickfile1</span>*<span class="nv">$movie_format</span> -i <span class="se">\</span>
-          *<span class="nv">$quickfile2</span>*<span class="nv">$movie_format</span> -i <span class="se">\</span>
-          *<span class="nv">$quickfile3</span>*<span class="nv">$movie_format</span>      <span class="se">\</span>
-          -filter_complex <span class="nv">hstack</span><span class="o">=</span><span class="nv">inputs</span><span class="o">=</span><span class="m">3</span> <span class="nv">$movie</span> <span class="se">\</span>
-   -hide_banner -loglevel error
-</code></pre></div>
- </p>
-</details>
-<p><br/>  </p>
-<details>
- <summary>Transform from pdf to png:</summary>
- <p>
-
- To use this script is necessary to install 
-<div class="highlight"><pre><span></span><code> brew install poppler 
-</code></pre></div>
-which contains the main command to use (pdftoppm). Note that the instalation takes a while. After that, you can use the following script which will transform all the pdf file in the folder and subfolders to png files.
-
- <div class="highlight"><pre><span></span><code><span class="ch">#!/bin/bash</span>
-
-<span class="nb">echo</span> <span class="s2">&quot;-------------------------------------------------&quot;</span>
-<span class="nb">echo</span> <span class="s2">&quot;Transforming from pdf to png the following files:&quot;</span>
-<span class="nv">filelist</span><span class="o">=</span><span class="sb">`</span>find . -type f -name <span class="s1">&#39;*.pdf&#39;</span><span class="sb">`</span>
-<span class="k">for</span> ii <span class="k">in</span> <span class="si">${</span><span class="nv">filelist</span><span class="si">}</span><span class="p">;</span> <span class="k">do</span>
-    <span class="nb">echo</span> <span class="nv">$ii</span>
-    pdftoppm <span class="nv">$ii</span> <span class="nv">$ii</span> -png
-<span class="k">done</span>
-</code></pre></div>
- </p>
-</details>
-<p><br/>  </p>
-<details>
- <summary>See list of dates with avaialable quicklook files at ITA:</summary>
- <p>
-
- <div class="highlight"><pre><span></span><code><span class="ch">#!/bin/bash                                                                                                                    </span>
-<span class="k">for</span> year <span class="k">in</span> <span class="k">$(</span>curl -s http://tsih3.uio.no/lapalma/ <span class="p">|</span>
-                  grep <span class="s1">&#39;\[DIR\]&#39;</span> <span class="p">|</span>
-                  sed <span class="s1">&#39;s/.*href=&quot;//&#39;</span> <span class="p">|</span>
-                  sed <span class="s1">&#39;s/&quot;.*//&#39;</span>
-             <span class="k">)</span><span class="p">;</span> <span class="k">do</span>
-    <span class="nb">echo</span> <span class="s2">&quot;---------------------------&quot;</span>
-    <span class="nb">echo</span> <span class="nv">$year</span>
-    <span class="nb">echo</span> <span class="s2">&quot;---------------------------&quot;</span>
-    <span class="k">for</span> date <span class="k">in</span> <span class="k">$(</span>curl -s http://tsih3.uio.no/lapalma/<span class="nv">$year</span> <span class="p">|</span>
-                      grep <span class="s1">&#39;\[DIR\]&#39;</span> <span class="p">|</span>
-                      sed <span class="s1">&#39;s/.*href=&quot;//&#39;</span> <span class="p">|</span>
-                      sed <span class="s1">&#39;s/&quot;.*//&#39;</span><span class="k">)</span><span class="p">;</span> <span class="k">do</span>
-        <span class="nb">echo</span> <span class="nv">$date</span>
-    <span class="k">done</span>
-<span class="k">done</span>
-</code></pre></div>
-
- </p>
-</details>
-<p><br/></p>
-<details>
- <summary>Download quicklook movies from ITA by date:</summary>
- <p>
-
-
- <div class="highlight"><pre><span></span><code><span class="ch">#!/bin/bash</span>
-<span class="nv">web</span><span class="o">=</span><span class="s2">&quot;http://tsih3.uio.no/lapalma/&quot;</span>
-<span class="nv">input</span><span class="o">=</span><span class="nv">$1</span>
-
-<span class="k">if</span> <span class="o">[</span> <span class="si">${#</span><span class="nv">input</span><span class="si">}</span> -eq <span class="m">0</span> <span class="o">]</span>
-<span class="k">then</span>
-    <span class="nv">folder</span><span class="o">=</span><span class="nv">$web</span>
-    <span class="nb">read</span> -p <span class="s2">&quot;Do you want to download all the available movies from &quot;</span><span class="nv">$folder</span><span class="s2">&quot; [y/n]: &quot;</span> yn
-    <span class="k">case</span> <span class="nv">$yn</span> <span class="k">in</span>
- <span class="o">[</span>Yy<span class="o">]</span>* <span class="o">)</span> wget -c -r -l <span class="m">3</span> -q --show-progress --cut-dirs<span class="o">=</span><span class="m">1</span> -nH --no-parent --reject<span class="o">=</span><span class="s2">&quot;index.html*&quot;</span> <span class="nv">$folder</span><span class="p">;;</span>
- <span class="o">[</span>Nn<span class="o">]</span>* <span class="o">)</span> break<span class="p">;;</span>
-    <span class="k">esac</span>           
-<span class="k">fi</span>
-
-<span class="k">if</span> <span class="o">[</span> <span class="si">${#</span><span class="nv">input</span><span class="si">}</span> -eq <span class="m">4</span> <span class="o">]</span>
-<span class="k">then</span>
-    <span class="nv">folder</span><span class="o">=</span><span class="nv">$web$input</span><span class="s2">&quot;/&quot;</span>
-    wget -c -r -l <span class="m">2</span> -q --show-progress --cut-dirs<span class="o">=</span><span class="m">1</span> -nH --no-parent --reject<span class="o">=</span><span class="s2">&quot;index.html*&quot;</span> <span class="nv">$folder</span>
-<span class="k">fi</span>
-
-<span class="k">if</span> <span class="o">[</span> <span class="si">${#</span><span class="nv">input</span><span class="si">}</span> -eq <span class="m">7</span> <span class="o">]</span>
-<span class="k">then</span>
-    <span class="nv">temp</span><span class="o">=(</span><span class="si">${</span><span class="nv">input</span><span class="p">//-/ </span><span class="si">}</span><span class="o">)</span>
-    <span class="nv">year</span><span class="o">=</span><span class="si">${</span><span class="nv">temp</span><span class="p">[0]</span><span class="si">}</span>
-    <span class="nv">folder</span><span class="o">=</span><span class="nv">$web$year</span><span class="s2">&quot;/&quot;</span>
-    <span class="nb">echo</span> <span class="nv">$folder</span>
-    <span class="nb">echo</span>  <span class="si">${</span><span class="nv">input</span><span class="si">}</span>*
-    <span class="k">for</span> date <span class="k">in</span> <span class="k">$(</span>curl -s <span class="nv">$folder</span> <span class="p">|</span>
-                      grep <span class="s1">&#39;\[DIR\]&#39;</span> <span class="p">|</span>
-                      sed <span class="s1">&#39;s/.*href=&quot;//&#39;</span> <span class="p">|</span>
-                      sed <span class="s1">&#39;s/&quot;.*//&#39;</span><span class="k">)</span><span class="p">;</span> <span class="k">do</span>
- <span class="k">if</span> <span class="o">[[</span> <span class="s2">&quot;</span><span class="nv">$date</span><span class="s2">&quot;</span> <span class="o">==</span> <span class="s2">&quot;</span><span class="nv">$input</span><span class="s2">&quot;</span>* <span class="o">]]</span><span class="p">;</span> <span class="k">then</span>
-     <span class="nb">echo</span> <span class="nv">$date</span>
-     wget -c -r -l <span class="m">2</span> -q --show-progress --cut-dirs<span class="o">=</span><span class="m">1</span> -nH --no-parent --reject<span class="o">=</span><span class="s2">&quot;index.html*&quot;</span> <span class="nv">$folder</span><span class="s2">&quot;/&quot;</span><span class="nv">$date</span>
- <span class="k">fi</span>
-    <span class="k">done</span>
-<span class="k">fi</span>
-
-<span class="k">if</span> <span class="o">[</span> <span class="si">${#</span><span class="nv">input</span><span class="si">}</span> -eq <span class="m">10</span> <span class="o">]</span>
-<span class="k">then</span>
-    <span class="nv">temp</span><span class="o">=(</span><span class="si">${</span><span class="nv">input</span><span class="p">//-/ </span><span class="si">}</span><span class="o">)</span>
-    <span class="nv">year</span><span class="o">=</span><span class="si">${</span><span class="nv">temp</span><span class="p">[0]</span><span class="si">}</span>
-    <span class="nv">folder</span><span class="o">=</span><span class="nv">$web$year</span><span class="s2">&quot;/&quot;</span><span class="nv">$input</span><span class="s2">&quot;/&quot;</span>
-    wget -c -r -l <span class="m">2</span> -q --show-progress --cut-dirs<span class="o">=</span><span class="m">1</span> -nH --no-parent --reject<span class="o">=</span><span class="s2">&quot;index.html*&quot;</span> <span class="nv">$folder</span>
-<span class="k">fi</span>
-</code></pre></div>
-
- </p>
-</details>
-<p><br/></p>
-<details>
- <summary>Extract IRIS SAA times for the SST log:</summary>
- <p>
-
- This scripts extracts the IRIS SAA times and copy them in your clipboard on MacOs systems.
- <div class="highlight"><pre><span></span><code><span class="ch">#!/bin/bash</span>
-<span class="c1">###########################################################################################################</span>
-<span class="c1"># IRIS_SAA </span>
-<span class="c1">#</span>
-<span class="c1"># This scripts automatically extracts the IRIS SAA times of the current day.</span>
-<span class="c1"># This information is located within TIM in https://iris.lmsal.com/health-safety/timeline/</span>
-<span class="c1"># After extracting them, the script copies them in your clipboard,</span>
-<span class="c1"># so you can paste the IRIS SAA times in the SST Github wiki.</span>
-<span class="c1">#</span>
-<span class="c1"># NOTE: Please note that for weekends, the script will provide the SAA dates</span>
-<span class="c1"># for Saturday, Sunday and Monday in a single block.</span>
-<span class="c1">#</span>
-<span class="c1"># Current version is designed for MacOs systems.</span>
-<span class="c1"># For Linux, define the following alias (if you have X installed):</span>
-<span class="c1">#     alias pbcopy=&#39;xsel --clipboard --input&#39;</span>
-<span class="c1">#     alias pbpaste=&#39;xsel --clipboard --output&#39;</span>
-<span class="c1"># or in case you use xclip:</span>
-<span class="c1">#     alias pbcopy=&#39;xclip -selection clipboard&#39;</span>
-<span class="c1">#     alias pbpaste=&#39;xclip -selection clipboard -o&#39;</span>
-<span class="c1">#</span>
-<span class="c1">#</span>
-<span class="c1"># You should obtain in your clipboard a result with the following format:</span>
-<span class="c1">#</span>
-<span class="c1"># &gt; 07:xx - 08:xx IRIS in SAA</span>
-<span class="c1"># &gt; 08:xx - 09:xx IRIS in SAA     </span>
-<span class="c1"># &gt; 09:xx - 09:xx IRIS in SAA     </span>
-<span class="c1"># &gt; 10:xx - 11:xx IRIS in SAA     </span>
-<span class="c1">#</span>
-<span class="c1"># v1.0: 2022-06-28. Daniel Nobrega-Siverio: desiveri@astro.uio.no</span>
-<span class="c1">#</span>
-<span class="c1">###########################################################################################################</span>
-
-<span class="c1"># IRIS TIM Webpage</span>
-<span class="nv">web</span><span class="o">=</span><span class="s2">&quot;https://iris.lmsal.com/health-safety/timeline/iris_tim_archive&quot;</span>
-<span class="c1"># Current day</span>
-<span class="nv">year</span><span class="o">=</span><span class="sb">`</span>date +<span class="s2">&quot;%Y&quot;</span><span class="sb">`</span>
-<span class="nv">month</span><span class="o">=</span><span class="sb">`</span>date +<span class="s2">&quot;%m&quot;</span><span class="sb">`</span>
-<span class="nv">day</span><span class="o">=</span><span class="sb">`</span>date +<span class="s2">&quot;%d&quot;</span><span class="sb">`</span> 
-<span class="nv">web</span><span class="o">=</span><span class="nv">$web</span><span class="s2">&quot;/&quot;</span><span class="nv">$year</span><span class="s2">&quot;/&quot;</span><span class="nv">$month</span><span class="s2">&quot;/&quot;</span><span class="nv">$day</span><span class="s2">&quot;/&quot;</span> 
-
-<span class="c1"># It looks for all the available versions of the TIM.</span>
-<span class="c1"># It extracts them and it takes the name of the latest version: </span>
-<span class="nv">iris_tim</span><span class="o">=</span><span class="sb">`</span>curl -s <span class="nv">$web</span> <span class="p">|</span> grep <span class="s2">&quot;.txt&quot;</span> <span class="p">|</span> sed <span class="s1">&#39;s/.*timeline_//&#39;</span> <span class="p">|</span> sed <span class="s1">&#39;s/\.txt.*//&#39;</span> <span class="p">|</span> sort -nr <span class="p">|</span> head -1<span class="sb">`</span>
-
-<span class="c1"># It greeps for the initial (SAAI) and ending (SAAO) times within the webpage,</span>
-<span class="c1"># creating two temporary files that store that information.</span>
-<span class="nv">web</span><span class="o">=</span><span class="nv">$web</span><span class="s2">&quot;iris_tim_&quot;</span><span class="nv">$iris_tim</span>
-<span class="nb">echo</span> <span class="s2">&quot;Getting IRIS SAA from: &quot;</span><span class="nv">$web</span>
-curl -s <span class="nv">$web</span> <span class="p">|</span> grep SAAI <span class="p">|</span> awk <span class="s1">&#39;{print $2}&#39;</span> <span class="p">|</span> sed -e <span class="s1">&#39;s/\(:..\).*/\1/&#39;</span> <span class="p">|</span> sed -e <span class="s1">&#39;s/^/&gt; /&#39;</span> &gt; saai.txt
-curl -s <span class="nv">$web</span> <span class="p">|</span> grep SAAO <span class="p">|</span> awk <span class="s1">&#39;{print $2}&#39;</span> <span class="p">|</span> sed <span class="s1">&#39;s/\(:..\).*/\1/&#39;</span> <span class="p">|</span> sed -e <span class="s1">&#39;s/$/ IRIS in SAA/&#39;</span> &gt; saao.txt
-<span class="c1"># It puts together the SAAI and SAAO times for the Markdown wiki, and removes the temporary files</span>
-paste -d <span class="s2">&quot;~&quot;</span> saai.txt saao.txt <span class="p">|</span> sed <span class="s1">&#39;s/~/ - /&#39;</span> <span class="p">|</span> pbcopy -selection c
-rm saai.txt
-rm saao.txt
-</code></pre></div>
- The script automatically finds the timeline for the current day within TIM in the following webpage (Please note that for weekends, the TIM link will provide the SAA dates for Saturday, Sunday and Monday):
- [IRIS_SAA](https://iris.lmsal.com/health-safety/timeline/)
-
- For Linux, if you have X installed you may define an equivalent to pbcopy from MacOS in this way :
- <div class="highlight"><pre><span></span><code><span class="nb">alias</span> <span class="nv">pbcopy</span><span class="o">=</span><span class="s1">&#39;xsel --clipboard --input&#39;</span>
-<span class="nb">alias</span> <span class="nv">pbpaste</span><span class="o">=</span><span class="s1">&#39;xsel --clipboard --output&#39;</span>
-</code></pre></div>
- or with xclip:
- <div class="highlight"><pre><span></span><code><span class="nb">alias</span> <span class="nv">pbcopy</span><span class="o">=</span><span class="s1">&#39;xclip -selection clipboard&#39;</span>
-<span class="nb">alias</span> <span class="nv">pbpaste</span><span class="o">=</span><span class="s1">&#39;xclip -selection clipboard -o&#39;</span>
-</code></pre></div>
- </p>
-</details>
-
-<p><br/></p>
-<h3 id="sst-computers">SST computers<a class="headerlink" href="#sst-computers" title="Permanent link">&para;</a></h3>
-<p>It is possible to login into the SST related computers to transfer files and to make the
-quicklook movies. To that end, type:
-<code>ssh obs@royac6.royac.iac.es</code></p>
-<p>It will require a password that observers should know. Then you can type, e.g., <code>ssh -X obs@transport1</code> to login into the transport1 machine.</p></div>
+<h1 id="swedish-1-m-solar-telescope">Swedish 1-m Solar Telescope</h1>
+<h2 id="compare-chromospheric-scans-across-instruments">Compare chromospheric scans across instruments</h2>
+<p>Record the line, wavelength sampling, scan order and restoration procedure. Use simultaneous wideband frames to estimate image motion and align the spectral sequences.</p>
+<p>Check the actual acquisition times of the red and blue wings before inferring asymmetries in a rapidly evolving jet.</p>
+<p><a href="https://www.isf.astro.su.se/">Related resource</a> · <a href="../codes/">Research software</a></p></div>
             </div>
         </div>
 
         <footer class="col-md-12">
             <hr>
-                <p>Copyright &copy; 2019 - 2022 Daniel Nobrega Siverio</p>
             <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
         </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
         <script>
             var base_url = "..",
                 shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
         </script>
-        <script src="../js/base.js" defer></script>
-        <script src="../search/main.js" defer></script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
 
         <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-lg">
         <div class="modal-content">
             <div class="modal-header">
                 <h4 class="modal-title" id="searchModalLabel">Search</h4>
-                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
                 <p>From here you can search these documents. Enter your search terms below.</p>
@@ -589,7 +190,7 @@ quicklook movies. To that end, type:
         <div class="modal-content">
             <div class="modal-header">
                 <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
-                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
               <table class="table">

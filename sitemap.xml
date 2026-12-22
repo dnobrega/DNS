@@ -2,52 +2,54 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://dnobrega.github.io/DNS/</loc>
-         <lastmod>2025-12-11</lastmod>
-         <changefreq>daily</changefreq>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://dnobrega.github.io/DNS/alma/</loc>
-         <lastmod>2025-12-11</lastmod>
-         <changefreq>daily</changefreq>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://dnobrega.github.io/DNS/bifrost/</loc>
-         <lastmod>2025-12-11</lastmod>
-         <changefreq>daily</changefreq>
+         <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+         <loc>https://dnobrega.github.io/DNS/codes/</loc>
+         <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+         <loc>https://dnobrega.github.io/DNS/cv/</loc>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://dnobrega.github.io/DNS/idl/</loc>
-         <lastmod>2025-12-11</lastmod>
-         <changefreq>daily</changefreq>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://dnobrega.github.io/DNS/iris/</loc>
-         <lastmod>2025-12-11</lastmod>
-         <changefreq>daily</changefreq>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://dnobrega.github.io/DNS/macos/</loc>
-         <lastmod>2025-12-11</lastmod>
-         <changefreq>daily</changefreq>
+         <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+         <loc>https://dnobrega.github.io/DNS/publications/</loc>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://dnobrega.github.io/DNS/python/</loc>
-         <lastmod>2025-12-11</lastmod>
-         <changefreq>daily</changefreq>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://dnobrega.github.io/DNS/sdo/</loc>
-         <lastmod>2025-12-11</lastmod>
-         <changefreq>daily</changefreq>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://dnobrega.github.io/DNS/solo/</loc>
-         <lastmod>2025-12-11</lastmod>
-         <changefreq>daily</changefreq>
+         <lastmod>2026-12-22</lastmod>
     </url>
     <url>
          <loc>https://dnobrega.github.io/DNS/sst/</loc>
-         <lastmod>2025-12-11</lastmod>
-         <changefreq>daily</changefreq>
+         <lastmod>2026-12-22</lastmod>
     </url>
 </urlset>

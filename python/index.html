@@ -1,31 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="light">
     <head>
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         
-        <meta name="author" content="Daniel Nobrega-Siverio">
+        <meta name="author" content="Daniel Nóbrega Siverio">
         <link rel="canonical" href="https://dnobrega.github.io/DNS/python/">
         <link rel="shortcut icon" href="../img/favicon.ico">
-        <title>Python - DNS</title>
+        <title>Python - Daniel Nóbrega-Siverio</title>
         <link href="../css/bootstrap.min.css" rel="stylesheet">
-        <link href="../css/font-awesome.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
         <link href="../css/base.css" rel="stylesheet">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/styles/github.min.css">
-
-        <script src="../js/jquery-1.10.2.min.js" defer></script>
-        <script src="../js/bootstrap.min.js" defer></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
-        <script>hljs.initHighlightingOnLoad();</script> 
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <link href="../profile.css" rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
     </head>
 
     <body>
         <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-dark">
             <div class="container">
-                <a class="navbar-brand" href="..">DNS</a>
+                <a class="navbar-brand" href="..">Daniel Nóbrega-Siverio</a>
                 <!-- Expander button -->
-                <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbar-collapse">
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
@@ -33,15 +35,24 @@
                 <div id="navbar-collapse" class="navbar-collapse collapse">
                         <!-- Main navigation -->
                         <ul class="nav navbar-nav">
-                            <li class="navitem">
-                                <a href=".." class="nav-link"></a>
+                            <li class="nav-item">
+                                <a href=".." class="nav-link">Research</a>
                             </li>
-                            <li class="dropdown active">
-                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Software <b class="caret"></b></a>
+                            <li class="nav-item">
+                                <a href="../cv/" class="nav-link">CV</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../publications/" class="nav-link">Publications</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../codes/" class="nav-link">Codes</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle active" aria-current="page" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Software</a>
                                 <ul class="dropdown-menu">
                                     
 <li>
-    <a href="../macos/" class="dropdown-item">Mac OS</a>
+    <a href="../macos/" class="dropdown-item">macOS</a>
 </li>
                                     
 <li>
@@ -49,7 +60,7 @@
 </li>
                                     
 <li>
-    <a href="./" class="dropdown-item active">Python</a>
+    <a href="./" class="dropdown-item active" aria-current="page">Python</a>
 </li>
                                     
 <li>
@@ -57,8 +68,8 @@
 </li>
                                 </ul>
                             </li>
-                            <li class="dropdown">
-                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Observations <b class="caret"></b></a>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Observations</a>
                                 <ul class="dropdown-menu">
                                     
 <li>
@@ -70,7 +81,7 @@
 </li>
                                     
 <li>
-    <a href="../solo/" class="dropdown-item">SOLO</a>
+    <a href="../solo/" class="dropdown-item">Solar Orbiter</a>
 </li>
                                     
 <li>
@@ -84,9 +95,9 @@
                             </li>
                         </ul>
 
-                    <ul class="nav navbar-nav ml-auto">
+                    <ul class="nav navbar-nav ms-md-auto">
                         <li class="nav-item">
-                            <a href="#" class="nav-link" data-toggle="modal" data-target="#mkdocs_search_modal">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
                                 <i class="fa fa-search"></i> Search
                             </a>
                         </li>
@@ -101,7 +112,7 @@
                                 </a>
                             </li>
                             <li class="nav-item">
-                                <a href="https://github.com/dnobrega/DNS" class="nav-link">dnobrega/DNS</a>
+                                <a href="https://github.com/dnobrega/DNS" class="nav-link"><i class="fa-brands fa-github"></i> GitHub</a>
                             </li>
                     </ul>
                 </div>
@@ -110,57 +121,21 @@
 
         <div class="container">
             <div class="row">
-                    <div class="col-md-3"><div class="navbar-light navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
     <div class="navbar-header">
-        <button type="button" class="navbar-toggler collapsed" data-toggle="collapse" data-target="#toc-collapse" title="Table of Contents">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
             <span class="fa fa-angle-down"></span>
         </button>
     </div>
 
     
-    <div id="toc-collapse" class="navbar-collapse collapse card bg-secondary">
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
         <ul class="nav flex-column">
             
-            <li class="nav-item" data-level="1"><a href="#python" class="nav-link">Python</a>
+            <li class="nav-item" data-bs-level="1"><a href="#python" class="nav-link">Python</a>
               <ul class="nav flex-column">
-            <li class="nav-item" data-level="2"><a href="#installation" class="nav-link">Installation</a>
+            <li class="nav-item" data-bs-level="2"><a href="#create-an-isolated-analysis-environment" class="nav-link">Create an isolated analysis environment</a>
               <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-level="2"><a href="#libraries" class="nav-link">Libraries</a>
-              <ul class="nav flex-column">
-            <li class="nav-item" data-level="3"><a href="#helita" class="nav-link">Helita</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-level="3"><a href="#irispy" class="nav-link">IRISpy</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-level="3"><a href="#aiapy" class="nav-link">AIApy</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-level="3"><a href="#sunpy" class="nav-link">SunPy</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-level="3"><a href="#chiantipy" class="nav-link">ChiantiPy</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-level="3"><a href="#scikit-learn" class="nav-link">Scikit-learn</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-              </ul>
-            </li>
-            <li class="nav-item" data-level="2"><a href="#scipy-meeting" class="nav-link">SciPy meeting</a>
-              <ul class="nav flex-column">
-            <li class="nav-item" data-level="3"><a href="#tutorials" class="nav-link">Tutorials</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
               </ul>
             </li>
               </ul>
@@ -170,103 +145,38 @@
 </div></div>
                     <div class="col-md-9" role="main">
 
-<h1 id="python">Python<a class="headerlink" href="#python" title="Permanent link">&para;</a></h1>
-<p>Python is an interpreted, high-level and general-purpose programming language. Created by Guido van Rossum and first released in 1991, Python's design philosophy emphasizes code readability with its notable use of significant whitespace. Its language constructs and object-oriented approach aim to help programmers write clear, logical code for small and large-scale projects. In the following, you can find some useful links to install Anaconda and interesting Python libraries as well as specific tutorials.</p>
-<hr />
-<h2 id="installation">Installation<a class="headerlink" href="#installation" title="Permanent link">&para;</a></h2>
-<p>For Python installation I recommend to use Anaconda: a package manager, an environment manager, a Python/R data science distribution, and a collection of over 7,500+ open-source packages.
-See the instructions for the installation here: <a href="https://docs.anaconda.com/anaconda/install/">Anaconda</a></p>
-<p>After the installation, typing in the terminal
-<div class="highlight"><pre><span></span><code>python --version
-</code></pre></div>
-you should get the latest version of Python from Anaconda (3.8.3 at the moment of writing this). If you get an older version, then modify your PATH
-to include Anaconda. For Mac under zsh, modify the <em>.zlogin</em> file in your home directory as follows:
-<div class="highlight"><pre><span></span><code><span class="nb">export</span> <span class="nv">ANACONDA_DIR</span><span class="o">=</span><span class="s2">&quot;/Users/username/opt/anaconda3/bin&quot;</span>
-<span class="nb">export</span> <span class="nv">PATH</span><span class="o">=</span><span class="nv">$ANACONDA_DIR</span> <span class="s2">&quot;:&quot;</span> <span class="nv">$PATH</span>
-</code></pre></div></p>
-<hr />
-<h2 id="libraries">Libraries<a class="headerlink" href="#libraries" title="Permanent link">&para;</a></h2>
-<h3 id="helita">Helita<a class="headerlink" href="#helita" title="Permanent link">&para;</a></h3>
-<p>Helita is a Python library for solar physics focused on interfacing with code and projects from the Institute of Theoretical Astrophysics (ITA) and the Rosseland Centre for Solar Physics (RoCS) at the University of Oslo. It contains routines to read SST observations and Bifrost simulations. You can install it through pip or cloning the directory from github, namely,</p>
-<div class="highlight"><pre><span></span><code>pip install git+https://github.com/ITA-Solar/helita.git@master
-</code></pre></div>
-<p>or</p>
-<div class="highlight"><pre><span></span><code>git clone https://github.com/ITA-solar/helita.git
-<span class="nb">cd</span> helita
-python setup.py install
-</code></pre></div>
-<p>For further details, check <a href="https://ita-solar.github.io/helita/install/">Helita</a>.</p>
-<h3 id="irispy">IRISpy<a class="headerlink" href="#irispy" title="Permanent link">&para;</a></h3>
-<p>Python library to analyze IRIS Level 2 data: <a href="https://iris.lmsal.com/itn45/IRIS-LMSALpy_chapter1.html">IRISpy</a></p>
-<p>It is probable that to run IRISSpy for the first ime, the only library is missing to install is <em>pyqtgraph</em>, so type in the terminal
-<div class="highlight"><pre><span></span><code>conda install pyqtgraph
-</code></pre></div>
-If everything is properly installed, you should be able to open a python session and type</p>
-<p><div class="highlight"><pre><span></span><code><span class="kn">import</span> <span class="nn">iris_lmsalpy</span> <span class="k">as</span> <span class="nn">iris</span>
-</code></pre></div>
-without any problem.</p>
-<h3 id="aiapy">AIApy<a class="headerlink" href="#aiapy" title="Permanent link">&para;</a></h3>
-<p>AIApy is a Python package for analyzing data from the Atmospheric Imaging Assembly (AIA) instrument onboard the Solar Dynamics Observatory spacecraft. 
-It includes software for converting AIA images from level 1 to level 1.5, point spread function deconvolution, and computing the wavelength and 
-temperature response functions for the EUV channels: <a href="https://aiapy.readthedocs.io/en/v0.2.0/">AIApy</a></p>
-<h3 id="sunpy">SunPy<a class="headerlink" href="#sunpy" title="Permanent link">&para;</a></h3>
-<p>SunPy is an open-source Python library for Solar Physics data analysis and vis
-ualization: <a href="https://sunpy.org/">Sunpy</a></p>
-<h3 id="chiantipy">ChiantiPy<a class="headerlink" href="#chiantipy" title="Permanent link">&para;</a></h3>
-<p>ChiantiPy is the Python interface to the CHIANTI atomic database for astrophysical spectroscopy. It provides the capability to calculate the emission line and continuum spectrum of an optically thin plasma based on the data in the CHIANTI database.</p>
-<p>To install it, first you need to get the CHIANTI database. If you have installed SSWIDL, then you already have it, so you just need to define the following
-enviroment variable (which depends on the location of your SSW folder), e.g.,
-<div class="highlight"><pre><span></span><code><span class="nb">export</span> <span class="nv">XUVTOP</span><span class="o">=</span><span class="s2">&quot;/Users/username/ssw/packages/chianti/dbase&quot;</span>
-</code></pre></div>
-If you do not have the database, then download it from: <a href="http://www.chiantidatabase.org/chianti_download.html">CHIANTI</a>. Extract the folder in a derided location and define the <code>XUVTOP</code> enviroment variable in a similar way as shown in the following:</p>
-<p><div class="highlight"><pre><span></span><code><span class="nb">export</span> <span class="nv">XUVTOP</span><span class="o">=</span><span class="s2">&quot;/Users/username/CHIANTI_10.0.1_database/&quot;</span>
-</code></pre></div>
-After that, close the following GitHub repository:</p>
-<p><div class="highlight"><pre><span></span><code>git clone --recursive https://github.com/chianti-atomic/ChiantiPy.git
-<span class="nb">cd</span> ChiantiPy
-python setup.py install
-</code></pre></div>
-It is recommended to install <code>ipyparallel</code>
-<div class="highlight"><pre><span></span><code>pip install ipyparallel
-</code></pre></div>
-since some routines in ChiantiPy use it. For further details, <a href="https://github.com/chianti-atomic/ChiantiPy">ChiantiPy</a></p>
-<h3 id="scikit-learn">Scikit-learn<a class="headerlink" href="#scikit-learn" title="Permanent link">&para;</a></h3>
-<p>Scikit-learn (formerly scikits.learn and also known as sklearn) is a free software machine learning library for the Python programming language.[2] It features various classification, regression and clustering algorithms including support vector machines, random forests, gradient boosting, k-means and DBSCAN, and is designed to interoperate with the Python numerical and scientific libraries NumPy and SciPy: <a href="https://scikit-learn.org/stable/install.html">scikit-learn</a></p>
-<hr />
-<h2 id="scipy-meeting">SciPy meeting<a class="headerlink" href="#scipy-meeting" title="Permanent link">&para;</a></h2>
-<p>The annual SciPy Conferences allows participants from academic, commercial, and governmental organizations to:
-- showcase their latest Scientific Python projects,
-- learn from skilled users and developers, and
-- collaborate on code development.</p>
-<p>The conferences generally consists of multiple days of tutorials followed by two-three days of presentations, and concludes with 1-2 days developer sprints on projects of interest to the attendees.</p>
-<p><a href="https://conference.scipy.org/">https://conference.scipy.org/</a></p>
-<h3 id="tutorials">Tutorials<a class="headerlink" href="#tutorials" title="Permanent link">&para;</a></h3>
-<ul>
-<li>Dask (multi-core execution on larger-than-memory datasets): <a href="https://github.com/dask/dask-tutorial">Dask tutorial</a></li>
-<li>Deep learning from scratch with pytorch: <a href="https://github.com/hugobowne/deep-learning-from-scratch-pytorch">Deep learning tutorial</a></li>
-<li>Jupyter widget ecosystem: <a href="https://github.com/jupyter-widgets/tutorial">Widget tutorial</a></li>
-</ul></div>
+<h1 id="python">Python</h1>
+<h2 id="create-an-isolated-analysis-environment">Create an isolated analysis environment</h2>
+<p>Create one environment per project. Run the following commands from its root in Bash or zsh.</p>
+<pre><code class="language-bash">python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install numpy scipy matplotlib
+python -c &quot;import sys; print(sys.executable)&quot;
+python -m pip freeze &gt; environment.txt
+</code></pre>
+<p>Check that the notebook kernel uses the same interpreter as the shell. Record the reader commit as well as package versions when publishing results.</p>
+<p><a href="https://docs.python.org/3/library/venv.html">Related resource</a> · <a href="../codes/">Research software</a></p></div>
             </div>
         </div>
 
         <footer class="col-md-12">
             <hr>
-                <p>Copyright &copy; 2019 - 2022 Daniel Nobrega Siverio</p>
             <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
         </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
         <script>
             var base_url = "..",
                 shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
         </script>
-        <script src="../js/base.js" defer></script>
-        <script src="../search/main.js" defer></script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
 
         <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-lg">
         <div class="modal-content">
             <div class="modal-header">
                 <h4 class="modal-title" id="searchModalLabel">Search</h4>
-                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
                 <p>From here you can search these documents. Enter your search terms below.</p>
@@ -286,7 +196,7 @@ since some routines in ChiantiPy use it. For further details, <a href="https://g
         <div class="modal-content">
             <div class="modal-header">
                 <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
-                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
               <table class="table">

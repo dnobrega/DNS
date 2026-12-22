@@ -1,31 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="light">
     <head>
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         
-        <meta name="author" content="Daniel Nobrega-Siverio">
+        <meta name="author" content="Daniel Nóbrega Siverio">
         <link rel="canonical" href="https://dnobrega.github.io/DNS/alma/">
         <link rel="shortcut icon" href="../img/favicon.ico">
-        <title>ALMA - DNS</title>
+        <title>ALMA - Daniel Nóbrega-Siverio</title>
         <link href="../css/bootstrap.min.css" rel="stylesheet">
-        <link href="../css/font-awesome.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
         <link href="../css/base.css" rel="stylesheet">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/styles/github.min.css">
-
-        <script src="../js/jquery-1.10.2.min.js" defer></script>
-        <script src="../js/bootstrap.min.js" defer></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
-        <script>hljs.initHighlightingOnLoad();</script> 
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <link href="../profile.css" rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
     </head>
 
     <body>
         <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-dark">
             <div class="container">
-                <a class="navbar-brand" href="..">DNS</a>
+                <a class="navbar-brand" href="..">Daniel Nóbrega-Siverio</a>
                 <!-- Expander button -->
-                <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbar-collapse">
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
@@ -33,15 +35,24 @@
                 <div id="navbar-collapse" class="navbar-collapse collapse">
                         <!-- Main navigation -->
                         <ul class="nav navbar-nav">
-                            <li class="navitem">
-                                <a href=".." class="nav-link"></a>
+                            <li class="nav-item">
+                                <a href=".." class="nav-link">Research</a>
                             </li>
-                            <li class="dropdown">
-                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Software <b class="caret"></b></a>
+                            <li class="nav-item">
+                                <a href="../cv/" class="nav-link">CV</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../publications/" class="nav-link">Publications</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../codes/" class="nav-link">Codes</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Software</a>
                                 <ul class="dropdown-menu">
                                     
 <li>
-    <a href="../macos/" class="dropdown-item">Mac OS</a>
+    <a href="../macos/" class="dropdown-item">macOS</a>
 </li>
                                     
 <li>
@@ -57,12 +68,12 @@
 </li>
                                 </ul>
                             </li>
-                            <li class="dropdown active">
-                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Observations <b class="caret"></b></a>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle active" aria-current="page" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Observations</a>
                                 <ul class="dropdown-menu">
                                     
 <li>
-    <a href="./" class="dropdown-item active">ALMA</a>
+    <a href="./" class="dropdown-item active" aria-current="page">ALMA</a>
 </li>
                                     
 <li>
@@ -70,7 +81,7 @@
 </li>
                                     
 <li>
-    <a href="../solo/" class="dropdown-item">SOLO</a>
+    <a href="../solo/" class="dropdown-item">Solar Orbiter</a>
 </li>
                                     
 <li>
@@ -84,9 +95,9 @@
                             </li>
                         </ul>
 
-                    <ul class="nav navbar-nav ml-auto">
+                    <ul class="nav navbar-nav ms-md-auto">
                         <li class="nav-item">
-                            <a href="#" class="nav-link" data-toggle="modal" data-target="#mkdocs_search_modal">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
                                 <i class="fa fa-search"></i> Search
                             </a>
                         </li>
@@ -101,7 +112,7 @@
                                 </a>
                             </li>
                             <li class="nav-item">
-                                <a href="https://github.com/dnobrega/DNS" class="nav-link">dnobrega/DNS</a>
+                                <a href="https://github.com/dnobrega/DNS" class="nav-link"><i class="fa-brands fa-github"></i> GitHub</a>
                             </li>
                     </ul>
                 </div>
@@ -110,29 +121,21 @@
 
         <div class="container">
             <div class="row">
-                    <div class="col-md-3"><div class="navbar-light navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
     <div class="navbar-header">
-        <button type="button" class="navbar-toggler collapsed" data-toggle="collapse" data-target="#toc-collapse" title="Table of Contents">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
             <span class="fa fa-angle-down"></span>
         </button>
     </div>
 
     
-    <div id="toc-collapse" class="navbar-collapse collapse card bg-secondary">
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
         <ul class="nav flex-column">
             
-            <li class="nav-item" data-level="1"><a href="#alma" class="nav-link">ALMA</a>
+            <li class="nav-item" data-bs-level="1"><a href="#alma" class="nav-link">ALMA</a>
               <ul class="nav flex-column">
-            <li class="nav-item" data-level="2"><a href="#data-analysis" class="nav-link">Data analysis</a>
+            <li class="nav-item" data-bs-level="2"><a href="#compare-brightness-temperature-at-matched-resolution" class="nav-link">Compare brightness temperature at matched resolution</a>
               <ul class="nav flex-column">
-            <li class="nav-item" data-level="3"><a href="#synthetic-data-from-bifrost" class="nav-link">Synthetic data from Bifrost</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-level="3"><a href="#model-data-from-bifrost" class="nav-link">Model data from Bifrost</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
               </ul>
             </li>
               </ul>
@@ -142,112 +145,32 @@
 </div></div>
                     <div class="col-md-9" role="main">
 
-<h1 id="alma">ALMA<a class="headerlink" href="#alma" title="Permanent link">&para;</a></h1>
-<p>The Atacama Large Millimeter/submillimeter Array (ALMA) is a radio interferometer constructed in the Atacama Desert at 5,000 meters above sea level in the northern Republic of Chile in South America. This radio telescope is composed of 66 high-precision antennas, which operate on wavelengths of 0.32 to 3.6 mm. Its main array has fifty antennas, each with 12-meter diameters, which act together as a single telescope: an interferometer. This is complemented by a compact array of four antennas with 12-meter diameters and 12 antennas with 7-meter diameters. ALMA’s antennas can be configured in different ways, spacing them at distances from 150 meters to 16 kilometers, giving ALMA a powerful “zoom” variable, which results in images clearer than the images from the Hubble Space Telescope (<a href="https://almascience.nrao.edu/about-alma/alma-basics">ALMA basics</a>).</p>
-<hr />
-<h4 id="alma-main-links">ALMA main links<a class="headerlink" href="#alma-main-links" title="Permanent link">&para;</a></h4>
-<ul>
-<li>ALMA home webpage: <a href="https://almascience.nrao.edu/">ALMA</a></li>
-<li>SSALMON home webpage: <a href="https://www.ssalmon.uio.no/">SSALMON</a></li>
-</ul>
-<h4 id="alma-literature">ALMA literature<a class="headerlink" href="#alma-literature" title="Permanent link">&para;</a></h4>
-<ul>
-<li>To be completed</li>
-</ul>
-<hr />
-<h2 id="data-analysis">Data analysis<a class="headerlink" href="#data-analysis" title="Permanent link">&para;</a></h2>
-<p>This is a brief documentation to analyze synthetic ALMA data from Bifrost simulations that have been stored in .h5 files. To that end, it is necessary to clone the Bifrost code and DNS package for the following instructions.</p>
-<h3 id="synthetic-data-from-bifrost">Synthetic data from Bifrost<a class="headerlink" href="#synthetic-data-from-bifrost" title="Permanent link">&para;</a></h3>
-<ul>
-<li>To get a list of the existing synthetic ALMA data files (int.h5) within a folder, type:
-<div class="highlight"><pre><span></span><code>f<span class="o">=</span>alma_synthfiles()
-</code></pre></div></li>
-<li>The synthetic files contain the following variables: 
-<div class="highlight"><pre><span></span><code><span class="nb">list</span><span class="o">=</span>[<span class="s1">&#39;Stokes_I&#39;</span>,<span class="s1">&#39;Tau1&#39;</span>,<span class="s1">&#39;Wavelength&#39;</span>]
-</code></pre></div>
-For instance, to read <em>Stokes_I</em>, type:
-<div class="highlight"><pre><span></span><code>stokes_i<span class="o">=</span>alma_readsynth(f(<span class="mi">0</span>),Stokes_I)
-</code></pre></div>
-The units of the output variables are changed in the DNS routines.
-<div class="highlight"><pre><span></span><code><span class="c1">; Stokes_I   : Stokes Intensity in erg/cm^2</span>
-<span class="c1">             ; We convert it to temperature:</span>
-<span class="c1">             ; Stokes_I * lambda^2/Kb</span>
-<span class="c1">; Tau1       : Optical depth in cm</span>
-<span class="c1">             ; We convert it to Mm</span>
-<span class="c1">; Wavelength : Wavelength in Angstrom</span>
-<span class="c1">             ; We convert it to mm</span>
-</code></pre></div>
-This is the list of wavelengths and their correspondence with the different ALMA bands:
-<div class="highlight"><pre><span></span><code> 0 : (lambda): 5000.000 for debugging purposes (should looks like a photosphere) 
-
-Band 3 // 3.2  -&gt; 2.77 [mm]
-
- 1 : (lambda): 32586136.73913, (freq)     92000000000.00121, (to K) 3.845497e+14
- 2 : (lambda): 31892814.68085, (freq)     94000000000.00017, (to K) 3.683600e+14
- 3 : (lambda): 31228381.04167, (freq)     95999999999.99896, (to K) 3.531715e+14
-
- 4 : (lambda): 28826197.88462, (freq)    104000000000.00137, (to K) 3.009272e+14
- 5 : (lambda): 28282307.35849, (freq)    105999999999.99835, (to K) 2.896786e+14
- 6 : (lambda): 27758560.92593, (freq)    107999999999.99969, (to K) 2.790491e+14
-
-Band 6 // 1.30 -&gt; 1.20 [mm]
-
- 7 : (lambda): 13091373.71179, (freq)    229000000000.00690, (to K) 6.206649e+13
- 8 : (lambda): 12978028.48485, (freq)    231000000000.00870, (to K) 6.099639e+13
- 9 : (lambda): 12866629.09871, (freq)    233000000000.00815, (to K) 5.995374e+13
-
-10 : (lambda): 12236426.85714, (freq)    244999999999.99716, (to K) 5.422455e+13
-11 : (lambda): 12137346.47773, (freq)    246999999999.99585, (to K) 5.334998e+13
-12 : (lambda): 12039857.75100, (freq)    249000000000.00040, (to K) 5.249639e+13
-
-Band 7 // 0.88 -&gt; 0.84 [mm]
-
-13 : (lambda):  8853882.39811, (freq)    338599999999.99500, (to K) 2.838927e+13
-14 : (lambda):  8801892.48385, (freq)    340600000000.00104, (to K) 2.805685e+13
-15 : (lambda):  8750509.57385, (freq)    342600000000.00214, (to K) 2.773023e+13
-16 : (lambda):  8550840.21677, (freq)    350600000000.01038, (to K) 2.647917e+13
-17 : (lambda):  8502338.57062, (freq)    352600000000.01105, (to K) 2.617963e+13
-18 : (lambda):  8454384.03835, (freq)    354600000000.00323, (to K) 2.588515e+13
-</code></pre></div></li>
-</ul>
-<h3 id="model-data-from-bifrost">Model data from Bifrost<a class="headerlink" href="#model-data-from-bifrost" title="Permanent link">&para;</a></h3>
-<ul>
-<li>To get a list of the existing model files (model.h5) that generated the ALMA synthetic files within a folder, type:
-<div class="highlight"><pre><span></span><code>g<span class="o">=</span>alma_modelfiles()
-</code></pre></div></li>
-<li>The model files contain the following variables: 
-<div class="highlight"><pre><span></span><code><span class="nb">list</span><span class="o">=</span>[<span class="s1">&#39;Pgas&#39;</span>,<span class="s1">&#39;temperature&#39;</span>,<span class="s1">&#39;dens&#39;</span>,<span class="s1">&#39;dx&#39;</span>,<span class="s1">&#39;dy&#39;</span>,<span class="s1">&#39;z&#39;</span>]
-</code></pre></div>
-The units of the output variables are as follows:
-<div class="highlight"><pre><span></span><code><span class="c1">;Pgas         : Gas pressure in CGS</span>
-<span class="c1">;temperature  : Temperature in K</span>
-<span class="c1">;dens         : Total density in CGS</span>
-<span class="c1">;dx           : X axis in cm. Converted to Mm.</span>
-<span class="c1">;dy           : Y axis in Mm. Converted to Mm.</span>
-<span class="c1">;z            : Z azis in Mm. Converted to Mm.</span>
-</code></pre></div></li>
-</ul></div>
+<h1 id="alma">ALMA</h1>
+<h2 id="compare-brightness-temperature-at-matched-resolution">Compare brightness temperature at matched resolution</h2>
+<p>Check the receiver band, spectral windows and time stamps. For solar mosaics, retain the acquisition time of each pointing. Inspect the synthesized beam and whether total-power data restore the large-scale signal.</p>
+<p>Convolve synthetic brightness maps with the observed beam before measuring contrasts. Treat missing short spacings separately from instrumental resolution.</p>
+<p><a href="https://almascience.eso.org/">Related resource</a> · <a href="../codes/">Research software</a></p></div>
             </div>
         </div>
 
         <footer class="col-md-12">
             <hr>
-                <p>Copyright &copy; 2019 - 2022 Daniel Nobrega Siverio</p>
             <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
         </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
         <script>
             var base_url = "..",
                 shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
         </script>
-        <script src="../js/base.js" defer></script>
-        <script src="../search/main.js" defer></script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
 
         <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-lg">
         <div class="modal-content">
             <div class="modal-header">
                 <h4 class="modal-title" id="searchModalLabel">Search</h4>
-                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
                 <p>From here you can search these documents. Enter your search terms below.</p>
@@ -267,7 +190,7 @@ The units of the output variables are as follows:
         <div class="modal-content">
             <div class="modal-header">
                 <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
-                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
               <table class="table">

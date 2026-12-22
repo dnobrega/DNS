@@ -1,31 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="light">
     <head>
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         
-        <meta name="author" content="Daniel Nobrega-Siverio">
+        <meta name="author" content="Daniel Nóbrega Siverio">
         <link rel="canonical" href="https://dnobrega.github.io/DNS/sdo/">
         <link rel="shortcut icon" href="../img/favicon.ico">
-        <title>SDO - DNS</title>
+        <title>SDO - Daniel Nóbrega-Siverio</title>
         <link href="../css/bootstrap.min.css" rel="stylesheet">
-        <link href="../css/font-awesome.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
         <link href="../css/base.css" rel="stylesheet">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/styles/github.min.css">
-
-        <script src="../js/jquery-1.10.2.min.js" defer></script>
-        <script src="../js/bootstrap.min.js" defer></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
-        <script>hljs.initHighlightingOnLoad();</script> 
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <link href="../profile.css" rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
     </head>
 
     <body>
         <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-dark">
             <div class="container">
-                <a class="navbar-brand" href="..">DNS</a>
+                <a class="navbar-brand" href="..">Daniel Nóbrega-Siverio</a>
                 <!-- Expander button -->
-                <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbar-collapse">
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
@@ -33,15 +35,24 @@
                 <div id="navbar-collapse" class="navbar-collapse collapse">
                         <!-- Main navigation -->
                         <ul class="nav navbar-nav">
-                            <li class="navitem">
-                                <a href=".." class="nav-link"></a>
+                            <li class="nav-item">
+                                <a href=".." class="nav-link">Research</a>
                             </li>
-                            <li class="dropdown">
-                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Software <b class="caret"></b></a>
+                            <li class="nav-item">
+                                <a href="../cv/" class="nav-link">CV</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../publications/" class="nav-link">Publications</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../codes/" class="nav-link">Codes</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Software</a>
                                 <ul class="dropdown-menu">
                                     
 <li>
-    <a href="../macos/" class="dropdown-item">Mac OS</a>
+    <a href="../macos/" class="dropdown-item">macOS</a>
 </li>
                                     
 <li>
@@ -57,8 +68,8 @@
 </li>
                                 </ul>
                             </li>
-                            <li class="dropdown active">
-                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Observations <b class="caret"></b></a>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle active" aria-current="page" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Observations</a>
                                 <ul class="dropdown-menu">
                                     
 <li>
@@ -70,11 +81,11 @@
 </li>
                                     
 <li>
-    <a href="../solo/" class="dropdown-item">SOLO</a>
+    <a href="../solo/" class="dropdown-item">Solar Orbiter</a>
 </li>
                                     
 <li>
-    <a href="./" class="dropdown-item active">SDO</a>
+    <a href="./" class="dropdown-item active" aria-current="page">SDO</a>
 </li>
                                     
 <li>
@@ -84,9 +95,9 @@
                             </li>
                         </ul>
 
-                    <ul class="nav navbar-nav ml-auto">
+                    <ul class="nav navbar-nav ms-md-auto">
                         <li class="nav-item">
-                            <a href="#" class="nav-link" data-toggle="modal" data-target="#mkdocs_search_modal">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
                                 <i class="fa fa-search"></i> Search
                             </a>
                         </li>
@@ -101,7 +112,7 @@
                                 </a>
                             </li>
                             <li class="nav-item">
-                                <a href="https://github.com/dnobrega/DNS" class="nav-link">dnobrega/DNS</a>
+                                <a href="https://github.com/dnobrega/DNS" class="nav-link"><i class="fa-brands fa-github"></i> GitHub</a>
                             </li>
                     </ul>
                 </div>
@@ -110,19 +121,23 @@
 
         <div class="container">
             <div class="row">
-                    <div class="col-md-3"><div class="navbar-light navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
     <div class="navbar-header">
-        <button type="button" class="navbar-toggler collapsed" data-toggle="collapse" data-target="#toc-collapse" title="Table of Contents">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
             <span class="fa fa-angle-down"></span>
         </button>
     </div>
 
     
-    <div id="toc-collapse" class="navbar-collapse collapse card bg-secondary">
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
         <ul class="nav flex-column">
             
-            <li class="nav-item" data-level="1"><a href="#sdo" class="nav-link">SDO</a>
+            <li class="nav-item" data-bs-level="1"><a href="#sdo" class="nav-link">SDO</a>
               <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#compare-aia-emission-with-hmi-magnetic-fields" class="nav-link">Compare AIA emission with HMI magnetic fields</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
               </ul>
             </li>
         </ul>
@@ -130,45 +145,32 @@
 </div></div>
                     <div class="col-md-9" role="main">
 
-<h1 id="sdo">SDO<a class="headerlink" href="#sdo" title="Permanent link">&para;</a></h1>
-<p>The Solar Dynamics Observatory (SDO) is a NASA satellite, considered to be a second-generation solar mission (also referred to as SOHO successor). Launched on February 11 (2010), SDO represents the first mission within NASA's LWS (Living With a Star) program, a space weather-focused and applications-driven research program. The goal of LWS is to understand the sun as a magnetic variable star and to measure its impact on life and society on Earth.</p>
-<hr />
-<h4 id="sdo-main-links">SDO main links<a class="headerlink" href="#sdo-main-links" title="Permanent link">&para;</a></h4>
-<ul>
-<li>SDO webpage: <a href="https://sdo.gsfc.nasa.gov/">SDO</a></li>
-<li>SDO data: <a href="https://sdo.gsfc.nasa.gov/data/">Data</a></li>
-<li>SDO/HMI: <a href="http://hmi.stanford.edu/">HMI</a></li>
-<li>HMI Science nuggets: <a href="http://hmi.stanford.edu/hminuggets/">HMI nuggets</a></li>
-<li>SDO/AIA: <a href="https://aia.lmsal.com/">AIA</a></li>
-</ul>
-<h4 id="sdo-literature">SDO literature<a class="headerlink" href="#sdo-literature" title="Permanent link">&para;</a></h4>
-<ul>
-<li>SDO full book: <a href="https://link.springer.com/book/10.1007/978-1-4614-3673-7">Chamberlin et al. 2012</a></li>
-<li>SDO paper: <a href="https://ui.adsabs.harvard.edu/abs/2012SoPh..275....3P/abstract">Pesnell et al. 2012</a></li>
-<li>SDO/HMI: <a href="https://ui.adsabs.harvard.edu/abs/2012SoPh..275..207S/abstract">Scherrer et al. 2012</a></li>
-<li>SDO/AIA: <a href="https://ui.adsabs.harvard.edu/abs/2012SoPh..275...17L/abstract">Lemen et al. 2012</a></li>
-</ul></div>
+<h1 id="sdo">SDO</h1>
+<h2 id="compare-aia-emission-with-hmi-magnetic-fields">Compare AIA emission with HMI magnetic fields</h2>
+<p>Record the data series, wavelength or magnetic observable, cadence and quality flags. Check exposure normalization before interpreting AIA intensity changes.</p>
+<p>Map both observables to a common grid. Keep line-of-sight and radial magnetic fields distinct, especially away from disk center.</p>
+<p><a href="https://jsoc.stanford.edu/">Related resource</a> · <a href="../codes/">Research software</a></p></div>
             </div>
         </div>
 
         <footer class="col-md-12">
             <hr>
-                <p>Copyright &copy; 2019 - 2022 Daniel Nobrega Siverio</p>
             <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
         </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
         <script>
             var base_url = "..",
                 shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
         </script>
-        <script src="../js/base.js" defer></script>
-        <script src="../search/main.js" defer></script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
 
         <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-lg">
         <div class="modal-content">
             <div class="modal-header">
                 <h4 class="modal-title" id="searchModalLabel">Search</h4>
-                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
                 <p>From here you can search these documents. Enter your search terms below.</p>
@@ -188,7 +190,7 @@
         <div class="modal-content">
             <div class="modal-header">
                 <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
-                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
               <table class="table">

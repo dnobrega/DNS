@@ -1,31 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="light">
     <head>
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         
-        <meta name="author" content="Daniel Nobrega-Siverio">
+        <meta name="author" content="Daniel Nóbrega Siverio">
         <link rel="canonical" href="https://dnobrega.github.io/DNS/iris/">
         <link rel="shortcut icon" href="../img/favicon.ico">
-        <title>IRIS - DNS</title>
+        <title>IRIS - Daniel Nóbrega-Siverio</title>
         <link href="../css/bootstrap.min.css" rel="stylesheet">
-        <link href="../css/font-awesome.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
         <link href="../css/base.css" rel="stylesheet">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/styles/github.min.css">
-
-        <script src="../js/jquery-1.10.2.min.js" defer></script>
-        <script src="../js/bootstrap.min.js" defer></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
-        <script>hljs.initHighlightingOnLoad();</script> 
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <link href="../profile.css" rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
     </head>
 
     <body>
         <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-dark">
             <div class="container">
-                <a class="navbar-brand" href="..">DNS</a>
+                <a class="navbar-brand" href="..">Daniel Nóbrega-Siverio</a>
                 <!-- Expander button -->
-                <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbar-collapse">
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
@@ -33,15 +35,24 @@
                 <div id="navbar-collapse" class="navbar-collapse collapse">
                         <!-- Main navigation -->
                         <ul class="nav navbar-nav">
-                            <li class="navitem">
-                                <a href=".." class="nav-link"></a>
+                            <li class="nav-item">
+                                <a href=".." class="nav-link">Research</a>
                             </li>
-                            <li class="dropdown">
-                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Software <b class="caret"></b></a>
+                            <li class="nav-item">
+                                <a href="../cv/" class="nav-link">CV</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../publications/" class="nav-link">Publications</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../codes/" class="nav-link">Codes</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Software</a>
                                 <ul class="dropdown-menu">
                                     
 <li>
-    <a href="../macos/" class="dropdown-item">Mac OS</a>
+    <a href="../macos/" class="dropdown-item">macOS</a>
 </li>
                                     
 <li>
@@ -57,8 +68,8 @@
 </li>
                                 </ul>
                             </li>
-                            <li class="dropdown active">
-                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Observations <b class="caret"></b></a>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle active" aria-current="page" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Observations</a>
                                 <ul class="dropdown-menu">
                                     
 <li>
@@ -66,11 +77,11 @@
 </li>
                                     
 <li>
-    <a href="./" class="dropdown-item active">IRIS</a>
+    <a href="./" class="dropdown-item active" aria-current="page">IRIS</a>
 </li>
                                     
 <li>
-    <a href="../solo/" class="dropdown-item">SOLO</a>
+    <a href="../solo/" class="dropdown-item">Solar Orbiter</a>
 </li>
                                     
 <li>
@@ -84,9 +95,9 @@
                             </li>
                         </ul>
 
-                    <ul class="nav navbar-nav ml-auto">
+                    <ul class="nav navbar-nav ms-md-auto">
                         <li class="nav-item">
-                            <a href="#" class="nav-link" data-toggle="modal" data-target="#mkdocs_search_modal">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
                                 <i class="fa fa-search"></i> Search
                             </a>
                         </li>
@@ -101,7 +112,7 @@
                                 </a>
                             </li>
                             <li class="nav-item">
-                                <a href="https://github.com/dnobrega/DNS" class="nav-link">dnobrega/DNS</a>
+                                <a href="https://github.com/dnobrega/DNS" class="nav-link"><i class="fa-brands fa-github"></i> GitHub</a>
                             </li>
                     </ul>
                 </div>
@@ -110,25 +121,21 @@
 
         <div class="container">
             <div class="row">
-                    <div class="col-md-3"><div class="navbar-light navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
     <div class="navbar-header">
-        <button type="button" class="navbar-toggler collapsed" data-toggle="collapse" data-target="#toc-collapse" title="Table of Contents">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
             <span class="fa fa-angle-down"></span>
         </button>
     </div>
 
     
-    <div id="toc-collapse" class="navbar-collapse collapse card bg-secondary">
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
         <ul class="nav flex-column">
             
-            <li class="nav-item" data-level="1"><a href="#iris" class="nav-link">IRIS</a>
+            <li class="nav-item" data-bs-level="1"><a href="#iris" class="nav-link">IRIS</a>
               <ul class="nav flex-column">
-            <li class="nav-item" data-level="2"><a href="#data-analysis" class="nav-link">Data analysis</a>
+            <li class="nav-item" data-bs-level="2"><a href="#match-spectra-to-slit-jaw-images" class="nav-link">Match spectra to slit-jaw images</a>
               <ul class="nav flex-column">
-            <li class="nav-item" data-level="3"><a href="#inspecting-iris-lvl3-data-with-crispex" class="nav-link">Inspecting IRIS LVL3 data with CRISPEX</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
               </ul>
             </li>
               </ul>
@@ -138,64 +145,32 @@
 </div></div>
                     <div class="col-md-9" role="main">
 
-<h1 id="iris">IRIS<a class="headerlink" href="#iris" title="Permanent link">&para;</a></h1>
-<p>The Interface Region Imaging Spectrograph (IRIS), is a NASA solar observation satellite. Launched on 28 June (2013), the mission was funded through the Small Explorer program to investigate the physical conditions of the solar limb, particularly the chromosphere of the Sun. The spacecraft consists of a satellite bus and spectrometer built by the Lockheed Martin Solar and Astrophysics Laboratory (LMSAL), and a telescope provided by the Smithsonian Astrophysical Observatory. IRIS is operated by LMSAL and NASA's Ames Research Center.</p>
-<hr />
-<h4 id="iris-main-links">IRIS main links<a class="headerlink" href="#iris-main-links" title="Permanent link">&para;</a></h4>
-<ul>
-<li>IRIS home webpage: <a href="https://iris.lmsal.com/">IRIS</a></li>
-<li>IRIS Science Highlights: <a href="http://iris.lmsal.com/science_highlights/">IRIS Higlights</a></li>
-<li>IRIS tutorials: <a href="https://iris.lmsal.com/tutorials.html">Tutorials</a></li>
-<li>IRIS Event Search: <a href="https://iris.lmsal.com/search/">IRIS Search</a></li>
-<li>IRIS Event Search + Other Telescopes/Observations: <a href="http://www.lmsal.com/heksearch/">HEK Search</a></li>
-<li>IRIS2 (a machine learning inversion tool): <a href="https://iris.lmsal.com/iris2/">IRIS2</a></li>
-</ul>
-<hr />
-<h2 id="data-analysis">Data analysis<a class="headerlink" href="#data-analysis" title="Permanent link">&para;</a></h2>
-<h3 id="inspecting-iris-lvl3-data-with-crispex">Inspecting IRIS LVL3 data with CRISPEX<a class="headerlink" href="#inspecting-iris-lvl3-data-with-crispex" title="Permanent link">&para;</a></h3>
-<p>These are the to create and analyze LVL3 data with CRISPEX, for instance, IRIS+SDO/AIA data.</p>
-<ul>
-<li>Download IRIS raster data + SDO data in the same folder.</li>
-<li>Open a SSWIDL session in that folder</li>
-<li>
-<p>Write 
-<div class="highlight"><pre><span></span><code>iris_xfiles
-</code></pre></div>
-and choose the folder with the data, choose one of the .fits and then create LVL3. </p>
-</li>
-<li>
-<p>After that, we make a list with the name of the IRIS and SDO files:
-<div class="highlight"><pre><span></span><code>f<span class="o">=</span>iris_files()
-</code></pre></div></p>
-</li>
-<li>
-<p>Finally,
-<div class="highlight"><pre><span></span><code>crispex, f(im), f(sp), sji<span class="o">=</span>f(AIA),<span class="o">/</span>win
-</code></pre></div></p>
-</li>
-</ul>
-<p>For more details abour CRISPEX, please check this link: <a href="https://www.lmsal.com/iris_science/doc?cmd=dcur&amp;proj_num=IS0561&amp;file_type=pdf">CRISPEX TUTORIAL</a>.</p></div>
+<h1 id="iris">IRIS</h1>
+<h2 id="match-spectra-to-slit-jaw-images">Match spectra to slit-jaw images</h2>
+<p>Start with a Level 2 raster and its slit-jaw sequence. Read the slit position and exposure time at each step. Inspect the wavelength reference and orbital drift before measuring Doppler shifts.</p>
+<p>Compare each slit position with the nearest image in time. Keep the raster scan direction and the reference wavelength with the velocity map.</p>
+<p><a href="https://iris.lmsal.com/">Related resource</a> · <a href="../codes/">Research software</a></p></div>
             </div>
         </div>
 
         <footer class="col-md-12">
             <hr>
-                <p>Copyright &copy; 2019 - 2022 Daniel Nobrega Siverio</p>
             <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
         </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
         <script>
             var base_url = "..",
                 shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
         </script>
-        <script src="../js/base.js" defer></script>
-        <script src="../search/main.js" defer></script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
 
         <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-lg">
         <div class="modal-content">
             <div class="modal-header">
                 <h4 class="modal-title" id="searchModalLabel">Search</h4>
-                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
                 <p>From here you can search these documents. Enter your search terms below.</p>
@@ -215,7 +190,7 @@ and choose the folder with the data, choose one of the .fits and then create LVL
         <div class="modal-content">
             <div class="modal-header">
                 <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
-                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
               <table class="table">

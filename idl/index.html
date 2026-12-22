@@ -1,31 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="light">
     <head>
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         
-        <meta name="author" content="Daniel Nobrega-Siverio">
+        <meta name="author" content="Daniel Nóbrega Siverio">
         <link rel="canonical" href="https://dnobrega.github.io/DNS/idl/">
         <link rel="shortcut icon" href="../img/favicon.ico">
-        <title>IDL - DNS</title>
+        <title>IDL - Daniel Nóbrega-Siverio</title>
         <link href="../css/bootstrap.min.css" rel="stylesheet">
-        <link href="../css/font-awesome.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
         <link href="../css/base.css" rel="stylesheet">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/styles/github.min.css">
-
-        <script src="../js/jquery-1.10.2.min.js" defer></script>
-        <script src="../js/bootstrap.min.js" defer></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
-        <script>hljs.initHighlightingOnLoad();</script> 
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <link href="../profile.css" rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
     </head>
 
     <body>
         <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-dark">
             <div class="container">
-                <a class="navbar-brand" href="..">DNS</a>
+                <a class="navbar-brand" href="..">Daniel Nóbrega-Siverio</a>
                 <!-- Expander button -->
-                <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbar-collapse">
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
@@ -33,19 +35,28 @@
                 <div id="navbar-collapse" class="navbar-collapse collapse">
                         <!-- Main navigation -->
                         <ul class="nav navbar-nav">
-                            <li class="navitem">
-                                <a href=".." class="nav-link"></a>
+                            <li class="nav-item">
+                                <a href=".." class="nav-link">Research</a>
                             </li>
-                            <li class="dropdown active">
-                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Software <b class="caret"></b></a>
+                            <li class="nav-item">
+                                <a href="../cv/" class="nav-link">CV</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../publications/" class="nav-link">Publications</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../codes/" class="nav-link">Codes</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle active" aria-current="page" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Software</a>
                                 <ul class="dropdown-menu">
                                     
 <li>
-    <a href="../macos/" class="dropdown-item">Mac OS</a>
+    <a href="../macos/" class="dropdown-item">macOS</a>
 </li>
                                     
 <li>
-    <a href="./" class="dropdown-item active">IDL</a>
+    <a href="./" class="dropdown-item active" aria-current="page">IDL</a>
 </li>
                                     
 <li>
@@ -57,8 +68,8 @@
 </li>
                                 </ul>
                             </li>
-                            <li class="dropdown">
-                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Observations <b class="caret"></b></a>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Observations</a>
                                 <ul class="dropdown-menu">
                                     
 <li>
@@ -70,7 +81,7 @@
 </li>
                                     
 <li>
-    <a href="../solo/" class="dropdown-item">SOLO</a>
+    <a href="../solo/" class="dropdown-item">Solar Orbiter</a>
 </li>
                                     
 <li>
@@ -84,9 +95,9 @@
                             </li>
                         </ul>
 
-                    <ul class="nav navbar-nav ml-auto">
+                    <ul class="nav navbar-nav ms-md-auto">
                         <li class="nav-item">
-                            <a href="#" class="nav-link" data-toggle="modal" data-target="#mkdocs_search_modal">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
                                 <i class="fa fa-search"></i> Search
                             </a>
                         </li>
@@ -101,7 +112,7 @@
                                 </a>
                             </li>
                             <li class="nav-item">
-                                <a href="https://github.com/dnobrega/DNS" class="nav-link">dnobrega/DNS</a>
+                                <a href="https://github.com/dnobrega/DNS" class="nav-link"><i class="fa-brands fa-github"></i> GitHub</a>
                             </li>
                     </ul>
                 </div>
@@ -110,49 +121,21 @@
 
         <div class="container">
             <div class="row">
-                    <div class="col-md-3"><div class="navbar-light navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
     <div class="navbar-header">
-        <button type="button" class="navbar-toggler collapsed" data-toggle="collapse" data-target="#toc-collapse" title="Table of Contents">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
             <span class="fa fa-angle-down"></span>
         </button>
     </div>
 
     
-    <div id="toc-collapse" class="navbar-collapse collapse card bg-secondary">
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
         <ul class="nav flex-column">
             
-            <li class="nav-item" data-level="1"><a href="#idl" class="nav-link">IDL</a>
+            <li class="nav-item" data-bs-level="1"><a href="#idl-and-solarsoft" class="nav-link">IDL and SolarSoft</a>
               <ul class="nav flex-column">
-            <li class="nav-item" data-level="2"><a href="#installation" class="nav-link">Installation</a>
+            <li class="nav-item" data-bs-level="2"><a href="#keep-shell-configuration-separate" class="nav-link">Keep shell configuration separate</a>
               <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-level="2"><a href="#sswidl" class="nav-link">SSWIDL</a>
-              <ul class="nav flex-column">
-            <li class="nav-item" data-level="3"><a href="#installation_1" class="nav-link">Installation</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-level="3"><a href="#terminal-configuration" class="nav-link">Terminal configuration</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-              </ul>
-            </li>
-            <li class="nav-item" data-level="2"><a href="#dnspro" class="nav-link">DNSPRO</a>
-              <ul class="nav flex-column">
-            <li class="nav-item" data-level="3"><a href="#installation_2" class="nav-link">Installation</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-level="3"><a href="#usage-examples-for-bifrost-runs" class="nav-link">Usage examples for Bifrost runs</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-level="3"><a href="#usage-examples-for-sst-obs" class="nav-link">Usage examples for SST obs</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
               </ul>
             </li>
               </ul>
@@ -162,156 +145,32 @@
 </div></div>
                     <div class="col-md-9" role="main">
 
-<h1 id="idl">IDL<a class="headerlink" href="#idl" title="Permanent link">&para;</a></h1>
-<p>IDL, short for Interactive Data Language, is a programming language used for data analysis. It is popular in particular areas of science, such as astronomy, atmospheric physics and medical imaging</p>
-<hr />
-<h2 id="installation">Installation<a class="headerlink" href="#installation" title="Permanent link">&para;</a></h2>
-<p>Ask in your institute to install it and to get a license since IDL is a paid programming language. 
-Once you have it, in your home directory, check your .zlogin file to see if you have defined the
-following variables: <code>IDL_DIR</code> and  <code>IDL_PATH</code>.
-In case of using Mac and tcsh, you should have something like this:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">export</span> <span class="nv">IDL_PATH</span><span class="o">=</span><span class="s2">&quot;/Applications/exelis/idl85/bin&quot;</span>
-<span class="nb">export</span> <span class="nv">IDL_DIR</span><span class="o">=</span><span class="s2">&quot;/Applications/exelis/idl85/&quot;</span>
-</code></pre></div>
-<p>including the <code>IDL_PATH</code> in your <code>PATH</code>:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">export</span> <span class="nv">PATH</span><span class="o">=</span><span class="nv">$PATH</span><span class="s2">&quot;:&quot;</span><span class="nv">$IDL_PATH</span>
-</code></pre></div>
-<hr />
-<h2 id="sswidl">SSWIDL<a class="headerlink" href="#sswidl" title="Permanent link">&para;</a></h2>
-<p>SolarSoft is a set of integrated software libraries, data bases, and system utilities which provide a common programming and data analysi\
-s environment for Solar Physics. It is primarily an IDL based system, although some instrument teams integrate executables written in oth\
-er languages.</p>
-<h3 id="installation_1">Installation<a class="headerlink" href="#installation_1" title="Permanent link">&para;</a></h3>
-<p>SSWIDL can be only used in csh/tcsh terminals, but we can configurate our terminal to launch without having to switch (see below).
-To install it, follow these instructions: <a href="http://www.lmsal.com/solarsoft/sswdoc/solarsoft/ssw_install_howto.html">SSWIDL_INSTALL</a>.
-Choose, e.g., the following packages to install: <em>chianti ontology aia iris hmi</em></p>
-<h3 id="terminal-configuration">Terminal configuration<a class="headerlink" href="#terminal-configuration" title="Permanent link">&para;</a></h3>
-<p>Once installed, configurate your csh/tcsh terminal to use SSWIDL.
-In your home directory, in the .login file you need to define
-the system variable <code>SSW</code> as the location of your
-SSW installation, e.g.:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">setenv </span>SSW <span class="s2">&quot;/Users/yourname/ssw&quot;</span>
-</code></pre></div>
-<p>Then you need to define the <code>SSW_INSTR</code> with the list of instruments you have included in the installation.</p>
-<div class="highlight"><pre><span></span><code><span class="nb">setenv </span>SSW_INSTR <span class="s2">&quot;chianti ontology aia iris hmi&quot;</span>
-</code></pre></div>
-<p>Finally, add the following line in your .login file:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">source</span> <span class="nv">$SSW</span>/gen/setup/setup.ssw /quiet
-</code></pre></div>
-<p>Once you have everything ready, in case you use zsh, you can define the following alias in your .zlogin (or .zshrc) file:
-<div class="highlight"><pre><span></span><code><span class="nb">alias </span><span class="nv">sswidl</span><span class="o">=</span><span class="s1">&#39;tcsh -c &quot;sswidl&quot;&#39;</span>
-</code></pre></div>
-This way you will be able to launch it without switching manually to tsch.</p>
-<hr />
-<h2 id="dnspro">DNSPRO<a class="headerlink" href="#dnspro" title="Permanent link">&para;</a></h2>
-<p>DNSPRO is a package of IDL routines developed by Daniel Nóbrega Siverio to visualize Bifrost simulations.
-So far, it depends on IDL routines of Bifrost, so you need to clone Bifrost. In addition to Bifrost visualization
-routines, now it includes basic routines for SST observations developed by Luc Rouppe van der Voort. </p>
-<h3 id="installation_2">Installation<a class="headerlink" href="#installation_2" title="Permanent link">&para;</a></h3>
-<p>You can clone the repository through HTTPS like this:</p>
-<div class="highlight"><pre><span></span><code>git clone https://username@github.com/dnobrega/DNS.git
-</code></pre></div>
-<p>replacing "username" with your github username.</p>
-<p>To use the package, it is necessary to modify your .login file in your home directory to add the following system variables.
-In case of working with zsh:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">export</span> <span class="nv">DNS</span><span class="o">=</span><span class="s2">&quot;/folder/DNS&quot;</span>
-</code></pre></div>
-<p>where <em>folder</em> is in this case the location where you have cloned the DNS package.</p>
-<p>Then you need to add <code>DNS</code> path to the <code>IDL_PATH</code>. You should have something like this
-in case of using tcsh and Mac:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">export</span> <span class="nv">IDL_PATH</span><span class="o">=</span><span class="s2">&quot;/Applications/exelis/idl85/bin&quot;&quot;:+&quot;</span><span class="nv">$BIFROST_IDL</span><span class="s2">&quot;:+&quot;</span><span class="nv">$DNS</span>
-</code></pre></div>
-<p>Finally, you need to define a variable called <code>DNS_PROJECTS</code> with the default
-location where you want to save the plots and movies you are going
-to create with the DNS package, e.g.,</p>
-<div class="highlight"><pre><span></span><code><span class="nb">export</span> <span class="nv">DNS_PROJECTS</span><span class="o">=</span><span class="s2">&quot;~/dns_plots&quot;</span>
-</code></pre></div>
-<p>and create that folder. Within <code>DNS_PROJECTS</code>, new folders will be automatically
-created with the name of the simulation when you save images or movies related
-to that simulation.</p>
-<h3 id="usage-examples-for-bifrost-runs">Usage examples for Bifrost runs<a class="headerlink" href="#usage-examples-for-bifrost-runs" title="Permanent link">&para;</a></h3>
-<p>Within a folder with a Bifrost experiment, run <code>SSWIDL</code>.
-The first plot we are going to create is a density plot:</p>
-<p><div class="highlight"><pre><span></span><code>dns_plot, <span class="s2">&quot;r&quot;</span>,snapt<span class="o">=</span><span class="mi">0</span>
-</code></pre></div>
-where you have to modify <code>snapt</code> variable with the number of snapshot you want to plot.
-In case of a 3D run, by default it will show the "XZ" plane along the whole Y-direction.
-You can modify which slices you want to show, e.g.,</p>
-<p><div class="highlight"><pre><span></span><code>dns_plot, <span class="s2">&quot;r&quot;</span>,snapt<span class="o">=</span><span class="mi">0</span>, iy0<span class="o">=</span><span class="mi">10</span>, iyf<span class="o">=</span><span class="mi">100</span>, iystep<span class="o">=</span><span class="mi">2</span>
-</code></pre></div>
-will show from index 10 to index 100 in Y-direction each two indexes.
-In case you want a specific slice in Y-direction,
-use <code>iyt</code>, e..g,</p>
-<p><div class="highlight"><pre><span></span><code>dns_plot, <span class="s2">&quot;r&quot;</span>,snapt<span class="o">=</span><span class="mi">0</span>, iyt<span class="o">=</span><span class="mi">300</span>, <span class="o">/</span>png
-</code></pre></div>
-In this case we have also added the png flag to save the image as a .png file
-in <code>DNS_PROJECTS</code> folder.</p>
-<p>You can also plot animations moving in time as follows:</p>
-<div class="highlight"><pre><span></span><code>dns_plot, <span class="s2">&quot;r&quot;</span>,snap0<span class="o">=</span><span class="mi">0</span>, snapf<span class="o">=</span><span class="mi">500</span>, step<span class="o">=</span><span class="mi">10</span>, iyt<span class="o">=</span><span class="mi">300</span>
-</code></pre></div>
-<p>That will show the XZ plane of the simulation in the index 300 of the Y-direction from
-snapshot 0 to snapshot 500 each 10 snapshots.</p>
-<p>You can save the previous animation, writing</p>
-<div class="highlight"><pre><span></span><code>dns_plot, <span class="s2">&quot;r&quot;</span>,snap0<span class="o">=</span><span class="mi">0</span>, snapf<span class="o">=</span><span class="mi">500</span>, step<span class="o">=</span><span class="mi">10</span>, iyt<span class="o">=</span><span class="mi">300</span>, <span class="o">/</span>movie, <span class="o">/</span>setplot
-</code></pre></div>
-<p>That will create a movie in your <code>DNS_PROJECTS</code> folder. The <code>setplot</code> flag is
-to create the movie using the Z buffer device.</p>
-<p>In 3D experiments you can plot different planes, for example,</p>
-<p><div class="highlight"><pre><span></span><code>dns_plot, <span class="s2">&quot;r&quot;</span>,snapt<span class="o">=</span><span class="mi">100</span>, dim<span class="o">=</span><span class="s2">&quot;yz&quot;</span>, ixstep<span class="o">=</span><span class="mi">10</span>
-</code></pre></div>
-which will show the YZ plane each 10 indexes in X-direction. You can do the same for XY,</p>
-<div class="highlight"><pre><span></span><code>dns_plot, <span class="s2">&quot;r&quot;</span>,snapt<span class="o">=</span><span class="mi">100</span>, dim<span class="o">=</span><span class="s2">&quot;xy&quot;</span>, izstep<span class="o">=</span><span class="mi">10</span>
-</code></pre></div>
-<p>You can customize your window size, thickness, colors, position of the plot... For instance,</p>
-<div class="highlight"><pre><span></span><code>dns_plot, <span class="s2">&quot;r&quot;</span>,snapt<span class="o">=</span><span class="mi">100</span>, dim<span class="o">=</span><span class="s2">&quot;xy&quot;</span>, xsize<span class="o">=</span><span class="mi">1200</span>, ysize<span class="o">=</span><span class="mi">600</span>, position<span class="o">=</span>[<span class="mf">0.14</span>,<span class="mf">0.08</span>, <span class="mf">0.92</span>, <span class="mf">0.74</span>]
-</code></pre></div>
-<p>Once you are happy with your plot setup, you can save it, so you will not need to write
-all the commands again. To do that, use</p>
-<p><div class="highlight"><pre><span></span><code>dns_plot, <span class="s2">&quot;r&quot;</span>,snapt<span class="o">=</span><span class="mi">100</span>, dim<span class="o">=</span><span class="s2">&quot;xy&quot;</span>, xsize<span class="o">=</span><span class="mi">1200</span>, ysize<span class="o">=</span><span class="mi">600</span>, position<span class="o">=</span>[<span class="mf">0.14</span>,<span class="mf">0.08</span>, <span class="mf">0.92</span>, <span class="mf">0.74</span>], <span class="o">/</span>save_dns_confi
-</code></pre></div>
-That will create a file in your current directory called <code>dns_confi.sav</code> with the plot parameters you have
-defined.</p>
-<h3 id="usage-examples-for-sst-obs">Usage examples for SST obs<a class="headerlink" href="#usage-examples-for-sst-obs" title="Permanent link">&para;</a></h3>
-<p>Within a folder with reduced SST observations, run <code>SSWIDL</code>.</p>
-<p>Then create a string list with the names of the cube files within that folder. To that end, type
-<div class="highlight"><pre><span></span><code>fcube, f
-</code></pre></div></p>
-<p>That will give you an array <code>f</code> of files that can be fcubes (floating-point cubes) or icubes (integer cubes).</p>
-<p>The following step is, e.g., to read the first cube of the list by writting
-<div class="highlight"><pre><span></span><code>cube<span class="o">=</span>lp_read(f(<span class="mi">0</span>),header<span class="o">=</span>header)
-</code></pre></div></p>
-<p>You can also run a CRISPEX session by doing the following. Let's assume your list contains the following files:
-<div class="highlight"><pre><span></span><code> <span class="mi">0</span> nb_6563_08<span class="o">:</span><span class="mi">05</span><span class="o">:</span>00_aligned_3950_2017<span class="o">-</span><span class="mi">05</span><span class="o">-</span>25T08<span class="o">:</span><span class="mi">07</span><span class="o">:</span><span class="mf">37.</span>icube
- <span class="mi">1</span> nb_6563_08<span class="o">:</span><span class="mi">05</span><span class="o">:</span>00_aligned_3950_2017<span class="o">-</span><span class="mi">05</span><span class="o">-</span>25T08<span class="o">:</span><span class="mi">07</span><span class="o">:</span>37_sp.icube
- <span class="mi">2</span> hmimag_2017<span class="o">-</span><span class="mi">05</span><span class="o">-</span>25T08<span class="o">:</span><span class="mi">07</span><span class="o">:</span>37_aligned_3950_2017<span class="o">-</span><span class="mi">05</span><span class="o">-</span>25T08<span class="o">:</span><span class="mi">07</span><span class="o">:</span><span class="mf">37.</span>fcube
-</code></pre></div>
-so,
-<div class="highlight"><pre><span></span><code>crispex, f[<span class="mi">0</span>], f[<span class="mi">1</span>], refcube<span class="o">=</span>f[<span class="mi">2</span>]
-</code></pre></div>
-will start a CRISPEX session using the Halpha data together with an HMI magnetogram as reference. Please remind that the first
-file has to be an image file and the second file has to be a sp (spectral) file. They are actually the same array, but
-ordered differently.</p></div>
+<h1 id="idl-and-solarsoft">IDL and SolarSoft</h1>
+<h2 id="keep-shell-configuration-separate">Keep shell configuration separate</h2>
+<p>Check the licensed IDL installation with <code>command -v idl</code>. Use the SolarSoft setup supplied by your institute and choose the instrument packages required for your observations.</p>
+<p>In zsh or Bash use <code>export SSW="$HOME/ssw"</code>. In tcsh use <code>setenv SSW "$HOME/ssw"</code>. Adjust the root to your installation. Keep IDL routine search paths separate from the shell executable path.</p>
+<p><a href="https://www.lmsal.com/solarsoft/">Related resource</a> · <a href="../codes/">Research software</a></p></div>
             </div>
         </div>
 
         <footer class="col-md-12">
             <hr>
-                <p>Copyright &copy; 2019 - 2022 Daniel Nobrega Siverio</p>
             <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
         </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
         <script>
             var base_url = "..",
                 shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
         </script>
-        <script src="../js/base.js" defer></script>
-        <script src="../search/main.js" defer></script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
 
         <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-lg">
         <div class="modal-content">
             <div class="modal-header">
                 <h4 class="modal-title" id="searchModalLabel">Search</h4>
-                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
                 <p>From here you can search these documents. Enter your search terms below.</p>
@@ -331,7 +190,7 @@ ordered differently.</p></div>
         <div class="modal-content">
             <div class="modal-header">
                 <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
-                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
               <table class="table">

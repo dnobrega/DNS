@@ -1,31 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="light">
     <head>
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         
-        <meta name="author" content="Daniel Nobrega-Siverio">
+        <meta name="author" content="Daniel Nóbrega Siverio">
         <link rel="canonical" href="https://dnobrega.github.io/DNS/solo/">
         <link rel="shortcut icon" href="../img/favicon.ico">
-        <title>SOLO - DNS</title>
+        <title>Solar Orbiter - Daniel Nóbrega-Siverio</title>
         <link href="../css/bootstrap.min.css" rel="stylesheet">
-        <link href="../css/font-awesome.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
         <link href="../css/base.css" rel="stylesheet">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/styles/github.min.css">
-
-        <script src="../js/jquery-1.10.2.min.js" defer></script>
-        <script src="../js/bootstrap.min.js" defer></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
-        <script>hljs.initHighlightingOnLoad();</script> 
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <link href="../profile.css" rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
     </head>
 
     <body>
         <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-dark">
             <div class="container">
-                <a class="navbar-brand" href="..">DNS</a>
+                <a class="navbar-brand" href="..">Daniel Nóbrega-Siverio</a>
                 <!-- Expander button -->
-                <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbar-collapse">
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
@@ -33,15 +35,24 @@
                 <div id="navbar-collapse" class="navbar-collapse collapse">
                         <!-- Main navigation -->
                         <ul class="nav navbar-nav">
-                            <li class="navitem">
-                                <a href=".." class="nav-link"></a>
+                            <li class="nav-item">
+                                <a href=".." class="nav-link">Research</a>
                             </li>
-                            <li class="dropdown">
-                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Software <b class="caret"></b></a>
+                            <li class="nav-item">
+                                <a href="../cv/" class="nav-link">CV</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../publications/" class="nav-link">Publications</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../codes/" class="nav-link">Codes</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Software</a>
                                 <ul class="dropdown-menu">
                                     
 <li>
-    <a href="../macos/" class="dropdown-item">Mac OS</a>
+    <a href="../macos/" class="dropdown-item">macOS</a>
 </li>
                                     
 <li>
@@ -57,8 +68,8 @@
 </li>
                                 </ul>
                             </li>
-                            <li class="dropdown active">
-                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Observations <b class="caret"></b></a>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle active" aria-current="page" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Observations</a>
                                 <ul class="dropdown-menu">
                                     
 <li>
@@ -70,7 +81,7 @@
 </li>
                                     
 <li>
-    <a href="./" class="dropdown-item active">SOLO</a>
+    <a href="./" class="dropdown-item active" aria-current="page">Solar Orbiter</a>
 </li>
                                     
 <li>
@@ -84,9 +95,9 @@
                             </li>
                         </ul>
 
-                    <ul class="nav navbar-nav ml-auto">
+                    <ul class="nav navbar-nav ms-md-auto">
                         <li class="nav-item">
-                            <a href="#" class="nav-link" data-toggle="modal" data-target="#mkdocs_search_modal">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
                                 <i class="fa fa-search"></i> Search
                             </a>
                         </li>
@@ -101,7 +112,7 @@
                                 </a>
                             </li>
                             <li class="nav-item">
-                                <a href="https://github.com/dnobrega/DNS" class="nav-link">dnobrega/DNS</a>
+                                <a href="https://github.com/dnobrega/DNS" class="nav-link"><i class="fa-brands fa-github"></i> GitHub</a>
                             </li>
                     </ul>
                 </div>
@@ -110,19 +121,23 @@
 
         <div class="container">
             <div class="row">
-                    <div class="col-md-3"><div class="navbar-light navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
     <div class="navbar-header">
-        <button type="button" class="navbar-toggler collapsed" data-toggle="collapse" data-target="#toc-collapse" title="Table of Contents">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
             <span class="fa fa-angle-down"></span>
         </button>
     </div>
 
     
-    <div id="toc-collapse" class="navbar-collapse collapse card bg-secondary">
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
         <ul class="nav flex-column">
             
-            <li class="nav-item" data-level="1"><a href="#solar-orbiter-solo" class="nav-link">Solar Orbiter (SolO)</a>
+            <li class="nav-item" data-bs-level="1"><a href="#solar-orbiter" class="nav-link">Solar Orbiter</a>
               <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#connect-eui-images-with-spice-spectra" class="nav-link">Connect EUI images with SPICE spectra</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
               </ul>
             </li>
         </ul>
@@ -130,58 +145,32 @@
 </div></div>
                     <div class="col-md-9" role="main">
 
-<h1 id="solar-orbiter-solo">Solar Orbiter (SolO)<a class="headerlink" href="#solar-orbiter-solo" title="Permanent link">&para;</a></h1>
-<p>The Solar Orbiter mission is a M-class ESA mission from the COSMIC Vision Program, launched successfully on February 2020. Following the commissioning during spring 2020, all instruments are now working nominally. The cruise phase of the mission will extend until the end of 2021.</p>
-<hr />
-<h4 id="solar-orbiter-main-links">Solar Orbiter main links<a class="headerlink" href="#solar-orbiter-main-links" title="Permanent link">&para;</a></h4>
-<ul>
-<li>Solar Orbiter ESA webpage: <a href="https://www.esa.int/Science_Exploration/Space_Science/Solar_Orbiter">ESA</a></li>
-<li>Solar Orbiter conferences: <a href="https://solarorbiter.sciencesconf.org/">CONF</a></li>
-<li>Solar Obiter Archive : <a href="http://soar.esac.esa.int/soar/">SOAR</a></li>
-<li>Solar Orbiter SOC repository: <a href="https://issues.cosmos.esa.int/solarorbiterwiki/display/SOSP/Solar+Orbiter+SOC+Public">SOSP</a></li>
-<li>SO/PHI instrument: <a href="https://www.iaa.csic.es/en/news/sophi-instrument-board-solar-orbiter-mission-obtains-first-autonomous-magnetic-map-sun">SO/PHI</a></li>
-<li>EUI data: <a href="https://wwwbis.sidc.be/EUI/data/">EUI</a></li>
-</ul>
-<h4 id="solo-literature-science">SolO literature (science)<a class="headerlink" href="#solo-literature-science" title="Permanent link">&para;</a></h4>
-<ul>
-<li>The Solar Orbiter mission. Science overview: <a href="https://ui.adsabs.harvard.edu/abs/2020A%26A...642A...1M/abstract">Science</a></li>
-<li>Models and data analysis tools for the Solar Orbiter mission: <a href="https://ui.adsabs.harvard.edu/abs/2020A%26A...642A...2R/abstract">Models</a></li>
-<li>The Solar Orbiter Science Activity Plan. Translating solar and heliospheric physics questions into action: <a href="https://ui.adsabs.harvard.edu/abs/2020A%26A...642A...3Z/abstract">Activity Plan</a></li>
-</ul>
-<h4 id="solo-literature-instruments">SolO literature (instruments)<a class="headerlink" href="#solo-literature-instruments" title="Permanent link">&para;</a></h4>
-<ul>
-<li>The Solar Orbiter Solar Wind Analyser (SWA) suite: <a href="https://ui.adsabs.harvard.edu/abs/2020A%26A...642A..16O/abstract">SWA</a></li>
-<li>The Spectrometer/Telescope for Imaging X-rays (STIX): <a href="https://ui.adsabs.harvard.edu/abs/2020A%26A...642A..15K/abstract">STIX</a></li>
-<li>The Solar Orbiter SPICE instrument. An extreme UV imaging spectrometer (SPICE): <a href="https://ui.adsabs.harvard.edu/abs/2020A%26A...642A..14S/abstract">SPICE</a></li>
-<li>The Solar Orbiter Heliospheric Imager (SoloHI): <a href="https://ui.adsabs.harvard.edu/abs/2020A%26A...642A..13H/abstract">SoloHI</a></li>
-<li>The Solar Orbiter Radio and Plasma Waves (RPW) instrument: <a href="https://ui.adsabs.harvard.edu/abs/2020A%26A...642A..12M/abstract">RPW</a></li>
-<li>The Polarimetric and Helioseismic Imager on Solar Orbiter (SO/PHI): <a href="https://ui.adsabs.harvard.edu/abs/2020A%26A...642A..11S/abstract">SO/PHI</a></li>
-<li>Metis: the Solar Orbiter visible light and ultraviolet coronal imager: <a href="https://ui.adsabs.harvard.edu/abs/2020A%26A...642A..10A/abstract">Metis</a></li>
-<li>The Solar Orbiter magnetometer: <a href="https://ui.adsabs.harvard.edu/abs/2020A%26A...642A...9H/abstract">SOM</a></li>
-<li>The Solar Orbiter EUI instrument: The Extreme Ultraviolet Imager (EUI): <a href="https://ui.adsabs.harvard.edu/abs/2020A%26A...642A...8R/abstract">EUI</a></li>
-<li>The Energetic Particle Detector. Energetic particle instrument suite for the Solar Orbiter mission: <a href="https://ui.adsabs.harvard.edu/abs/2020A%26A...642A...7R/abstract">EPD</a></li>
-</ul></div>
+<h1 id="solar-orbiter">Solar Orbiter</h1>
+<h2 id="connect-eui-images-with-spice-spectra">Connect EUI images with SPICE spectra</h2>
+<p>Choose a shared time range and check the EUI telescope, passband, SPICE slit and raster cadence. Record spacecraft position and observer distance from each file.</p>
+<p>For a comparison with Earth-based observations, check the light-travel-time convention before applying a correction. Reproject to a common observer and test the alignment on identifiable structures.</p>
+<p><a href="https://soar.esac.esa.int/soar/">Related resource</a> · <a href="../codes/">Research software</a></p></div>
             </div>
         </div>
 
         <footer class="col-md-12">
             <hr>
-                <p>Copyright &copy; 2019 - 2022 Daniel Nobrega Siverio</p>
             <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
         </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
         <script>
             var base_url = "..",
                 shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
         </script>
-        <script src="../js/base.js" defer></script>
-        <script src="../search/main.js" defer></script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
 
         <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-lg">
         <div class="modal-content">
             <div class="modal-header">
                 <h4 class="modal-title" id="searchModalLabel">Search</h4>
-                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
                 <p>From here you can search these documents. Enter your search terms below.</p>
@@ -201,7 +190,7 @@
         <div class="modal-content">
             <div class="modal-header">
                 <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
-                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
               <table class="table">

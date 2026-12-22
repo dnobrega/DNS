@@ -1,31 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="light">
     <head>
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Documentation about useful software packages, code, telescopes and satellites.">
-        <meta name="author" content="Daniel Nobrega-Siverio">
+        <meta name="description" content="Solar physicist at CEA Paris-Saclay studying magnetic flux emergence, reconnection and coronal heating.">
+        <meta name="author" content="Daniel Nóbrega Siverio">
         <link rel="canonical" href="https://dnobrega.github.io/DNS/">
         <link rel="shortcut icon" href="img/favicon.ico">
-        <title>DNS</title>
+        <title>Daniel Nóbrega-Siverio</title>
         <link href="css/bootstrap.min.css" rel="stylesheet">
-        <link href="css/font-awesome.min.css" rel="stylesheet">
+        <link href="css/fontawesome.min.css" rel="stylesheet">
+        <link href="css/brands.min.css" rel="stylesheet">
+        <link href="css/solid.min.css" rel="stylesheet">
+        <link href="css/v4-font-face.min.css" rel="stylesheet">
         <link href="css/base.css" rel="stylesheet">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/styles/github.min.css">
-
-        <script src="js/jquery-1.10.2.min.js" defer></script>
-        <script src="js/bootstrap.min.js" defer></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
-        <script>hljs.initHighlightingOnLoad();</script> 
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <link href="profile.css" rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
     </head>
 
     <body class="homepage">
         <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-dark">
             <div class="container">
-                <a class="navbar-brand" href=".">DNS</a>
+                <a class="navbar-brand" href=".">Daniel Nóbrega-Siverio</a>
                 <!-- Expander button -->
-                <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbar-collapse">
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
@@ -33,15 +35,24 @@
                 <div id="navbar-collapse" class="navbar-collapse collapse">
                         <!-- Main navigation -->
                         <ul class="nav navbar-nav">
-                            <li class="navitem active">
-                                <a href="." class="nav-link"></a>
+                            <li class="nav-item">
+                                <a href="." class="nav-link active" aria-current="page">Research</a>
                             </li>
-                            <li class="dropdown">
-                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Software <b class="caret"></b></a>
+                            <li class="nav-item">
+                                <a href="cv/" class="nav-link">CV</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="publications/" class="nav-link">Publications</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="codes/" class="nav-link">Codes</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Software</a>
                                 <ul class="dropdown-menu">
                                     
 <li>
-    <a href="macos/" class="dropdown-item">Mac OS</a>
+    <a href="macos/" class="dropdown-item">macOS</a>
 </li>
                                     
 <li>
@@ -57,8 +68,8 @@
 </li>
                                 </ul>
                             </li>
-                            <li class="dropdown">
-                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Observations <b class="caret"></b></a>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Observations</a>
                                 <ul class="dropdown-menu">
                                     
 <li>
@@ -70,7 +81,7 @@
 </li>
                                     
 <li>
-    <a href="solo/" class="dropdown-item">SOLO</a>
+    <a href="solo/" class="dropdown-item">Solar Orbiter</a>
 </li>
                                     
 <li>
@@ -84,9 +95,9 @@
                             </li>
                         </ul>
 
-                    <ul class="nav navbar-nav ml-auto">
+                    <ul class="nav navbar-nav ms-md-auto">
                         <li class="nav-item">
-                            <a href="#" class="nav-link" data-toggle="modal" data-target="#mkdocs_search_modal">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
                                 <i class="fa fa-search"></i> Search
                             </a>
                         </li>
@@ -96,12 +107,12 @@
                                 </a>
                             </li>
                             <li class="nav-item">
-                                <a rel="next" href="macos/" class="nav-link">
+                                <a rel="next" href="cv/" class="nav-link">
                                     Next <i class="fa fa-arrow-right"></i>
                                 </a>
                             </li>
                             <li class="nav-item">
-                                <a href="https://github.com/dnobrega/DNS" class="nav-link">dnobrega/DNS</a>
+                                <a href="https://github.com/dnobrega/DNS" class="nav-link"><i class="fa-brands fa-github"></i> GitHub</a>
                             </li>
                     </ul>
                 </div>
@@ -110,20 +121,32 @@
 
         <div class="container">
             <div class="row">
-                    <div class="col-md-3"><div class="navbar-light navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
     <div class="navbar-header">
-        <button type="button" class="navbar-toggler collapsed" data-toggle="collapse" data-target="#toc-collapse" title="Table of Contents">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
             <span class="fa fa-angle-down"></span>
         </button>
     </div>
 
     
-    <div id="toc-collapse" class="navbar-collapse collapse card bg-secondary">
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
         <ul class="nav flex-column">
             
-            <li class="nav-item" data-level="1"><a href="#dns" class="nav-link">DNS</a>
+            <li class="nav-item" data-bs-level="1"><a href="#daniel-nobrega-siverio" class="nav-link">Daniel Nóbrega-Siverio</a>
               <ul class="nav flex-column">
-            <li class="nav-item" data-level="3"><a href="#about-me" class="nav-link">About me</a>
+            <li class="nav-item" data-bs-level="2"><a href="#what-keeps-small-coronal-loops-hot" class="nav-link">What keeps small coronal loops hot?</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#what-happens-as-magnetic-flux-crosses-the-chromosphere" class="nav-link">What happens as magnetic flux crosses the chromosphere?</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#can-we-see-reconnection-in-a-narrow-jet" class="nav-link">Can we see reconnection in a narrow jet?</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#research-leadership" class="nav-link">Research leadership</a>
               <ul class="nav flex-column">
               </ul>
             </li>
@@ -134,155 +157,40 @@
 </div></div>
                     <div class="col-md-9" role="main">
 
-<h1 id="dns">DNS<a class="headerlink" href="#dns" title="Permanent link">&para;</a></h1>
-<p>DNS is a Github repository developed by Daniel Nóbrega Siverio whose aim is to providing guidance
-in the installation and configuration of progamming languages, software packages, as well as
-useful information about solar telescopes and satellites, among others.</p>
-<p>You can clone the repository through HTTPS like this:</p>
-<div class="highlight"><pre><span></span><code>git clone https://username@github.com/dnobrega/DNS.git
-</code></pre></div>
-<p>replacing "username" with your github username.</p>
-<hr />
-<h3 id="about-me">About me<a class="headerlink" href="#about-me" title="Permanent link">&para;</a></h3>
-<p>I am an indefinite FC2 postdoctoral researcher at Instituto de Astrofísica de Canarias (IAC), funded by the ERC Synergy Grant “Whole Sun” since December 2023. Previously, I held a 3-year postdoctoral position at the Rosseland Centre for Solar Physics (RoCS), University of Oslo (2018–2021), where I continue as a Guest Researcher since 2021. My work combines advanced radiative-MHD simulations, space- and ground-based observations, code development, and, more recently, machine-learning techniques to investigate fundamental phenomena in the solar atmosphere.</p>
-<h4 id="papers">Papers<a class="headerlink" href="#papers" title="Permanent link">&para;</a></h4>
-<p>39 papers in refereed journals. 936 citations. H-index: 18. riq-index = 146, tori-index = 2.1. Updated by 2025-12-11 <a href="https://ui.adsabs.harvard.edu/search/filter_property_fq_property=AND&amp;filter_property_fq_property=property%3A%22refereed%22&amp;fq=%7B!type%3Daqp%20v%3D%24fq_database%7D&amp;fq=%7B!type%3Daqp%20v%3D%24fq_property%7D&amp;fq_database=database%3A%20astronomy&amp;fq_property=(property%3A%22refereed%22)&amp;p_=0&amp;q=author%3A(%22nobrega-siverio%22)&amp;sort=date%20desc%2C%20bibcode%20desc">(ADS)</a></p>
-<h4 id="prizes">Prizes<a class="headerlink" href="#prizes" title="Permanent link">&para;</a></h4>
-<blockquote>
-<ul>
-<li>Early Career Researcher Prize of 2021 by the European Solar Physics Division (ESPD):<br />
-<a href="https://www.eps.org/blogpost/739454/367988/2021-ESPD-PhD-Thesis-and-Early-Career-Researcher-Prizes-awarded">ESPD news</a>   </li>
-<li>Prize for the best Astrophysics thesis of 2018 in Spain by the Sociedad Española de Astronomía (SEA):<br />
-<a href="https://www.sea-astronomia.es/noticias/daniel-nobrega-siverio-isabel-santos-y-concepcion-cardenas-premios-sea-tesis-2019">SEA news</a></li>
-</ul>
-</blockquote>
-<h4 id="invited-talks">Invited talks<a class="headerlink" href="#invited-talks" title="Permanent link">&para;</a></h4>
-<p>I have delivered numerous contributions at international meetings, including 3 invited keynote reviews, 10 invited conferences, 33 contributed talks, and 7 invited seminars at research centers worldwide, highlightin the following ones:</p>
-<blockquote>
-<ul>
-<li>
-<p>3D reconnection in Coronal Bright Points. [Invited Conference]
-Joint MUSE/IRIS Science Meeting, Mountain View, US (2025-10-27–30).</p>
-</li>
-<li>
-<p>Deciphering solar coronal heating. [Invited Conference]
-Third China–Europe Solar Physics Meeting, Beijing, China (2025-09-15–19).</p>
-</li>
-<li>
-<p>Flux emergence preceding energetic solar atmospheric events. [Invited Conference]
-“Sun, Space weather, &amp; Solar–Stellar connections”, Bangalore, India (2025-01-21–24).</p>
-</li>
-<li>
-<p>Disentangling magnetic reconnection in the Sun. [Invited Keynote Review]
-17th European Solar Physics Meeting, Torino, Italy (2024-09-09–13).</p>
-</li>
-<li>
-<p>Energizing small-scale loops through surface convection. [Invited Conference]
-45th COSPAR Scientific Assembly, Busan, South Korea (2024-07-13–21).</p>
-</li>
-<li>
-<p>CBP diagnostic observables for MUSE and Solar-C/EUVST. [Invited Conference]
-American Geophysical Union (AGU) Meeting, San Francisco, US (2023-12-11–15).</p>
-</li>
-<li>
-<p>Numerical experiments about ephemeral magnetic flux emergence. [Invited Seminar]
-Kyoto University, Japan (2023-10-09–10).</p>
-</li>
-<li>
-<p>Simulations of flux emergence events. [Invited Seminar]
-International School of Space Science, L’Aquila, Italy (2022-04-11–15).</p>
-</li>
-<li>
-<p>Modeling solar coronal jets and surges. [Invited Keynote Review]
-Hinode-14/IRIS-11 Meeting, Washington, US (2021-10-25–28).</p>
-</li>
-<li>
-<p>Modeling UV bursts. [Invited Keynote Review]
-10th IRIS Meeting, Bangalore, India (2019-11-04–08).</p>
-</li>
-</ul>
-</blockquote>
-<h4 id="honors-grants">Honors &amp; Grants<a class="headerlink" href="#honors-grants" title="Permanent link">&para;</a></h4>
-<p>I have secured 7 highly competitive research grants as PI at national and international level, highlighting the following international ones:</p>
-<blockquote>
-<ul>
-<li>
-<p>Coronal Bright Points from Hinode and Solar Orbiter to MUSE and Solar-C.
-ESA Archival Research Visitor Programme, ESTEC (Netherlands), 2026-01-19–2026-02-13 (~5 k€).</p>
-</li>
-<li>
-<p>Unprecedented coronal jet observations using high-resolution EUI data.
-Guest Investigator Call, Royal Observatory of Belgium (ROB), 2024–2025 (~5 k€, joint PI with Reetika Joshi).</p>
-</li>
-<li>
-<p>Unraveling Surges: a joint perspective from numerical models, observations, and ML.
-International Space Science Institute (ISSI), Switzerland, 2022-09–2024-02 (~40 k€, 3 meetings in Bern).</p>
-</li>
-</ul>
-</blockquote>
-<p>In addition, during my PhD I got the following funding:</p>
-<blockquote>
-<ul>
-<li><em>Funding for Research Stay at Lockheed Martin Solar and Astrophysics Laboratory.</em> <br />
- LMSAL, Palo Alto, USA, (5 weeks, 2016/09).  </li>
-<li><em>Funding for Research Stay at Lockheed Martin Solar and Astrophysics Laboratory.</em><br />
- LMSAL, Palo Alto, USA, (4 weeks, 2015/08).  </li>
-<li><em>Funding for Research Stay at Lockheed Martin Solar and Astrophysics Laboratory.</em> <br />
- LMSAL, Palo Alto, USA, (9 weeks, 2014/10).               </li>
-<li><em>4-year government grant to pursue doctoral studies at the IAC/ULL.</em> <br />
-Research Project 'The solar atmosphere, 3D numerical simulation of physical processes and observations'. P.I.: Prof F. Moreno Insertis (2013-09).</li>
-</ul>
-</blockquote>
-<h4 id="education">Education<a class="headerlink" href="#education" title="Permanent link">&para;</a></h4>
-<p>2013 – 2018 : Doctorate.<br />
-Thesis: <em>Eruptive phenomena in the solar atmosphere: radiation-MHD modeling and code development.</em>  </p>
-<blockquote>
-<ul>
-<li>Supervisor: Prof. Fernando Moreno Insertis  </li>
-<li>Co-supervisor: Dr. Juan Martínez Sykora  </li>
-<li>Instituto de Astrofísica de Canarias (IAC)  </li>
-<li>Universidad de La Laguna (ULL)</li>
-</ul>
-</blockquote>
-<p>2012 – 2013 : Master's Degree in Astrophysics.<br />
-Master's Thesis: <em>Magnetic flux emergence from the interior to the solar corona: reconnection, instabilities and jets.</em>  </p>
-<blockquote>
-<ul>
-<li>Supervisor: Prof. Fernando Moreno Insertis  </li>
-<li>Co-supervisor: Dr. Juan Martínez Sykora  </li>
-<li>Instituto de Astrofísica de Canarias (IAC)  </li>
-<li>Universidad de La Laguna (ULL)</li>
-</ul>
-</blockquote>
-<p>2007 – 2012 : Graduate in Physics.<br />
-Degree's Thesis: <em>Use of 3D numerical experiments about the solar plasma dynamics.</em>  </p>
-<blockquote>
-<ul>
-<li>Supervisor: Prof. Fernando Moreno Insertis  </li>
-<li>Universidad de La Laguna (ULL)</li>
-</ul>
-</blockquote></div>
+<h1 id="daniel-nobrega-siverio">Daniel Nóbrega-Siverio</h1>
+<p><strong>Solar physicist · Department of Astrophysics, IRFU · CEA Paris-Saclay, France</strong></p>
+<p>How does magnetic flux rising from the solar interior heat the corona and trigger eruptions? I follow the magnetic field through the solar atmosphere in radiative magnetohydrodynamic simulations. I then calculate what a telescope would see and compare the predictions with images and spectra from the Sun.</p>
+<p><a href="cv/">Curriculum vitae</a> · <a href="Daniel_Nobrega_Siverio_CV.pdf">Download CV (PDF)</a> · <a href="publications/">Publications</a> · <a href="https://orcid.org/0000-0002-7788-6482">ORCID</a></p>
+<h2 id="what-keeps-small-coronal-loops-hot">What keeps small coronal loops hot?</h2>
+<p>Coronal bright points are small systems of magnetic loops that can remain bright for hours. My collaborators and I showed how <a href="https://doi.org/10.3847/2041-8213/ad0df0">surface convection supplies energy to the loops</a>. We then identified <a href="https://doi.org/10.1051/0004-6361/202662789">recurrent three-dimensional reconnection</a> in regions dominated by one magnetic polarity.</p>
+<h2 id="what-happens-as-magnetic-flux-crosses-the-chromosphere">What happens as magnetic flux crosses the chromosphere?</h2>
+<p>The chromosphere contains both charged and neutral particles. I developed a <a href="https://doi.org/10.1051/0004-6361/202037809">parallel ambipolar diffusion module for Bifrost</a> to study how their relative motion dissipates magnetic energy. My work on <a href="https://doi.org/10.3847/1538-4357/aa956c">surges and ultraviolet bursts</a> connects cool ejected material with nearby hot emission.</p>
+<h2 id="can-we-see-reconnection-in-a-narrow-jet">Can we see reconnection in a narrow jet?</h2>
+<p>We compared <a href="https://doi.org/10.1051/0004-6361/202555357">Solar Orbiter images with synthetic emission from Bifrost</a> to investigate whether small bright structures in coronal jets trace plasmoids produced during reconnection.</p>
+<h2 id="research-leadership">Research leadership</h2>
+<p>I lead a project at Nagoya University’s ISEE on magnetic flux emergence from the solar interior. At CEA, I lead an active-region emissivity study within the COSPAR ISWAT team S2-06. These projects connect the dynamics of emerging fields with measurable signatures of energy release.</p>
+<p><a href="cv/">Projects, supervision and awards</a> · <a href="codes/">Research software</a> · <a href="https://github.com/dnobrega">GitHub</a></p></div>
             </div>
         </div>
 
         <footer class="col-md-12">
             <hr>
-                <p>Copyright &copy; 2019 - 2022 Daniel Nobrega Siverio</p>
             <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
         </footer>
+        <script src="js/bootstrap.bundle.min.js"></script>
         <script>
             var base_url = ".",
                 shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
         </script>
-        <script src="js/base.js" defer></script>
-        <script src="search/main.js" defer></script>
+        <script src="js/base.js"></script>
+        <script src="search/main.js"></script>
 
         <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-lg">
         <div class="modal-content">
             <div class="modal-header">
                 <h4 class="modal-title" id="searchModalLabel">Search</h4>
-                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
                 <p>From here you can search these documents. Enter your search terms below.</p>
@@ -302,7 +210,7 @@ Degree's Thesis: <em>Use of 3D numerical experiments about the solar plasma dyna
         <div class="modal-content">
             <div class="modal-header">
                 <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
-                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
               <table class="table">
@@ -342,6 +250,6 @@ Degree's Thesis: <em>Use of 3D numerical experiments about the solar plasma dyna
 </html>
 
 <!--
-MkDocs version : 1.2.3
-Build Date UTC : 2025-12-11 23:05:21.140801+00:00
+MkDocs version : 1.6.1
+Build Date UTC : 2026-12-22 21:56:12.566103+00:00
 -->

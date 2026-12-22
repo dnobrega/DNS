@@ -1,31 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="light">
     <head>
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         
-        <meta name="author" content="Daniel Nobrega-Siverio">
+        <meta name="author" content="Daniel Nóbrega Siverio">
         <link rel="canonical" href="https://dnobrega.github.io/DNS/bifrost/">
         <link rel="shortcut icon" href="../img/favicon.ico">
-        <title>Bifrost - DNS</title>
+        <title>Bifrost - Daniel Nóbrega-Siverio</title>
         <link href="../css/bootstrap.min.css" rel="stylesheet">
-        <link href="../css/font-awesome.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
         <link href="../css/base.css" rel="stylesheet">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/styles/github.min.css">
-
-        <script src="../js/jquery-1.10.2.min.js" defer></script>
-        <script src="../js/bootstrap.min.js" defer></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
-        <script>hljs.initHighlightingOnLoad();</script> 
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <link href="../profile.css" rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
     </head>
 
     <body>
         <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-dark">
             <div class="container">
-                <a class="navbar-brand" href="..">DNS</a>
+                <a class="navbar-brand" href="..">Daniel Nóbrega-Siverio</a>
                 <!-- Expander button -->
-                <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbar-collapse">
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
@@ -33,15 +35,24 @@
                 <div id="navbar-collapse" class="navbar-collapse collapse">
                         <!-- Main navigation -->
                         <ul class="nav navbar-nav">
-                            <li class="navitem">
-                                <a href=".." class="nav-link"></a>
+                            <li class="nav-item">
+                                <a href=".." class="nav-link">Research</a>
                             </li>
-                            <li class="dropdown active">
-                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Software <b class="caret"></b></a>
+                            <li class="nav-item">
+                                <a href="../cv/" class="nav-link">CV</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../publications/" class="nav-link">Publications</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../codes/" class="nav-link">Codes</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle active" aria-current="page" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Software</a>
                                 <ul class="dropdown-menu">
                                     
 <li>
-    <a href="../macos/" class="dropdown-item">Mac OS</a>
+    <a href="../macos/" class="dropdown-item">macOS</a>
 </li>
                                     
 <li>
@@ -53,12 +64,12 @@
 </li>
                                     
 <li>
-    <a href="./" class="dropdown-item active">Bifrost</a>
+    <a href="./" class="dropdown-item active" aria-current="page">Bifrost</a>
 </li>
                                 </ul>
                             </li>
-                            <li class="dropdown">
-                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Observations <b class="caret"></b></a>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Observations</a>
                                 <ul class="dropdown-menu">
                                     
 <li>
@@ -70,7 +81,7 @@
 </li>
                                     
 <li>
-    <a href="../solo/" class="dropdown-item">SOLO</a>
+    <a href="../solo/" class="dropdown-item">Solar Orbiter</a>
 </li>
                                     
 <li>
@@ -84,9 +95,9 @@
                             </li>
                         </ul>
 
-                    <ul class="nav navbar-nav ml-auto">
+                    <ul class="nav navbar-nav ms-md-auto">
                         <li class="nav-item">
-                            <a href="#" class="nav-link" data-toggle="modal" data-target="#mkdocs_search_modal">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
                                 <i class="fa fa-search"></i> Search
                             </a>
                         </li>
@@ -101,7 +112,7 @@
                                 </a>
                             </li>
                             <li class="nav-item">
-                                <a href="https://github.com/dnobrega/DNS" class="nav-link">dnobrega/DNS</a>
+                                <a href="https://github.com/dnobrega/DNS" class="nav-link"><i class="fa-brands fa-github"></i> GitHub</a>
                             </li>
                     </ul>
                 </div>
@@ -110,29 +121,21 @@
 
         <div class="container">
             <div class="row">
-                    <div class="col-md-3"><div class="navbar-light navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
     <div class="navbar-header">
-        <button type="button" class="navbar-toggler collapsed" data-toggle="collapse" data-target="#toc-collapse" title="Table of Contents">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
             <span class="fa fa-angle-down"></span>
         </button>
     </div>
 
     
-    <div id="toc-collapse" class="navbar-collapse collapse card bg-secondary">
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
         <ul class="nav flex-column">
             
-            <li class="nav-item" data-level="1"><a href="#bifrost" class="nav-link">Bifrost</a>
+            <li class="nav-item" data-bs-level="1"><a href="#bifrost" class="nav-link">Bifrost</a>
               <ul class="nav flex-column">
-            <li class="nav-item" data-level="2"><a href="#installation" class="nav-link">Installation</a>
+            <li class="nav-item" data-bs-level="2"><a href="#read-a-snapshot-reproducibly" class="nav-link">Read a snapshot reproducibly</a>
               <ul class="nav flex-column">
-            <li class="nav-item" data-level="3"><a href="#getting-bifrost" class="nav-link">Getting Bifrost</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-level="3"><a href="#terminal-configuration" class="nav-link">Terminal configuration</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
               </ul>
             </li>
               </ul>
@@ -142,132 +145,32 @@
 </div></div>
                     <div class="col-md-9" role="main">
 
-<h1 id="bifrost">Bifrost<a class="headerlink" href="#bifrost" title="Permanent link">&para;</a></h1>
-<p>Bifrost is a massively parallel code developed for tridimensional numerical experiments of stellar atmospheres <a href="http://adsabs.harvard.edu/abs/2011A%26A...531A.154G">(Gudiksen et al. 2011)</a>. In order to explicitly solve the standard partial differential equations of magnetohydrodynamics (MHD), its core uses a staggered mesh in cartesian coordinates <code>(x,y,z)</code>. The positioning of the variables in the mesh is as follows: the scalar variables, e.g., the density <code>ρ</code>, are defined in the center of the numerical cells; the components of the basic vector fields, namely, the magnetic field <code>B_i</code> and linear momentum <code>p_i</code>,  are located at the center of the cell faces;  and the cross product or curl of those vectors, like <code>(vxB)_i</code> or <code>J_i</code>, are defined on the cell edges.</p>
-<p>The numerical scheme is a classic method of lines (MOL). It is based on a sixth order operator for the spatial derivatives. Since Bifrost uses a staggered mesh, it is not possible to avoid the use of interpolations to re-collocate the variables in space during the computations. Those interpolations are of fifth order. The time derivatives can follow a predictor-corrector scheme of third order described by <a href="https://ui.adsabs.harvard.edu/abs/1979acmp.proc..313H/abstract">Hyman (1979)</a> or a third order Runge Kuttta method. In both cases, the timestep is controlled by the Courant-Friedrichs-Lewy (CFL) criterion <a href="http://adsabs.harvard.edu/abs/1928MatAn.100...32C">(Courant et al. 1928)</a>.</p>
-<p>In spite of using high-order methods, the numerical codes are diffusive by their own nature due to the discretization of the equations. To ensure stability, Bifrost employs a diffusive operator that consists of two main terms: a small global diffusive term and the so called hyperdiffusion term inspired by <a href="http://sirrah.troja.mff.cuni.cz/~toast/archiv/nordlund-95.ps">Nordlund &amp; Galsgaard (1995)</a>. The latter is a location-specific diffusion that acts in small regions of large gradients or jumps in the variables, like in current sheets or shocks.</p>
-<p>The advantage of using the Bifrost code is that it includes different modules that provide relevant physics for the solar atmosphere.</p>
-<hr />
-<h4 id="bifrost-literature">Bifrost literature<a class="headerlink" href="#bifrost-literature" title="Permanent link">&para;</a></h4>
-<p>In the following, we list the papers that describe the main modules of Bifrost:</p>
-<ul>
-<li>Equation of state: <a href="http://adsabs.harvard.edu/abs/1975A%26A....42..407G">Gustafsson et al. (1975)</a></li>
-<li>Injection of magnetic field through the bottom boundary of the convection zone: <a href="http://adsabs.harvard.edu/abs/2008ApJ...679..871M">Martínez-Sykora et al. (2008)</a></li>
-<li>Radiative transfer solver with coherent scattering: <a href="http://adsabs.harvard.edu/abs/2000ApJ...536..465S">Skartlien (2000)</a> and <a href="http://adsabs.harvard.edu/abs/2010A%26A...517A..49H">Hayek et al. (2010)</a></li>
-<li>Nonequilibrium ionization of Hydrogen: <a href="http://adsabs.harvard.edu/abs/2011A%26A...530A.124L">Leenaarts et al. (2011)</a></li>
-<li>Radiative transfer in the chromosphere: <a href="http://adsabs.harvard.edu/abs/2012A%26A...539A..39C">Carlsson and Leenaarts (2012)</a></li>
-<li>Generalized Ohm's Law: <a href="http://adsabs.harvard.edu/abs/2012ApJ...753..161M">Martínez-Sykora et al. (2012)</a></li>
-<li>Nonequilibrium ionization of <em>optically thin ions</em>: <a href="http://adsabs.harvard.edu/abs/2013AJ....145...72O">Olluri et al. (2013)</a></li>
-<li>Nonequilibrium ionization of Helium: <a href="http://adsabs.harvard.edu/abs/2016ApJ...817..125G">Golding et al. (2016)</a></li>
-<li>Lagrangian Tracing module: <a href="http://adsabs.harvard.edu/abs/2018A%26A...616A.136L">Leenaarts (2018)</a></li>
-<li>New ambipolar diffusion module: <a href="https://ui.adsabs.harvard.edu/abs/2020A%26A...638A..79N/abstract">Nóbrega-Siverio et al. (2020)</a></li>
-</ul>
-<hr />
-<h2 id="installation">Installation<a class="headerlink" href="#installation" title="Permanent link">&para;</a></h2>
-<h3 id="getting-bifrost">Getting Bifrost<a class="headerlink" href="#getting-bifrost" title="Permanent link">&para;</a></h3>
-<p>Bifrost is located on github. The repository is private, meaning you
-should be logged in with your github username to see it at:</p>
-<p><a href="https://github.com/ITA-Solar/Bifrost">Bifrost repository</a></p>
-<p>To get started with the new repository, you'll need to have git
-(pre-installed in most machines) and configure it to use your name and
-email address you registered with github, by doing something like:</p>
-<div class="highlight"><pre><span></span><code>git config --global user.name <span class="s2">&quot;Your name&quot;</span>  
-git config --global user.email username@example.com
-</code></pre></div>
-<p>You can clone the repository through HTTPS like this:</p>
-<div class="highlight"><pre><span></span><code>git clone https://username@github.com/ITA-Solar/Bifrost.git
-</code></pre></div>
-<p>replacing "username" with your github username.</p>
-<h3 id="terminal-configuration">Terminal configuration<a class="headerlink" href="#terminal-configuration" title="Permanent link">&para;</a></h3>
-<p>It can be useful to create (or modify) your <em>.login</em> (in csh/tcsh) or <em>.zlogin</em> (in zsh) file in your home directory to add a Bifrost system variable.</p>
-<p>In case of working with zsh:<br />
-<div class="highlight"><pre><span></span><code><span class="nb">export</span> <span class="nv">BIFROST</span><span class="o">=</span><span class="s2">&quot;/folder/Bifrost&quot;</span>
-</code></pre></div>
-In case of tcsh:<br />
-<div class="highlight"><pre><span></span><code>setenv BIFROST <span class="s2">&quot;/folder/Bifrost&quot;</span>
-</code></pre></div>
-where <em>folder</em> is the location where you have cloned the Bifrost repository. </p>
-<p>To use the IDL routines of Bifrost, modify your .zlogin file to add the following system variables.
-In case of working with tcsh:
-<div class="highlight"><pre><span></span><code><span class="nb">export</span> <span class="nv">BIFROST_IDL</span><span class="o">=</span><span class="nv">$BIFROST</span><span class="s2">&quot;/IDL&quot;</span>
-</code></pre></div>
-where <code>BIFROST</code> is a system variable for your Bifrost repository (see Bifrost section).
-Then, modifiy your <code>IDL_PATH</code> to the the Bifrost IDL folder:</p>
-<div class="highlight"><pre><span></span><code><span class="nb">export</span> <span class="nv">IDL_PATH</span><span class="o">=</span><span class="s2">&quot;/Applications/exelis/idl85/bin&quot;&quot;:+&quot;</span><span class="nv">$BIFROST_IDL</span>
-</code></pre></div>
-<p>It is also necessary to define a system variable called <code>OSC_CSTAGGER</code>, which
-depends on your operative system.</p>
-<ul>
-<li>If you use a Linux system:
-<div class="highlight"><pre><span></span><code><span class="nb">export</span> <span class="nv">OSC_CSTAGGER</span><span class="o">=</span><span class="nv">$BIFROST_IDL</span><span class="s2">&quot;/cstagger/linux&quot;</span>
-</code></pre></div></li>
-<li>In case of a intelmac:
-<div class="highlight"><pre><span></span><code><span class="nb">export</span> <span class="nv">OSC_CSTAGGER</span><span class="o">=</span><span class="nv">$BIFROST_IDL</span><span class="s2">&quot;/cstagger/intelmac&quot;</span>
-</code></pre></div></li>
-</ul>
-<p>The next step is to go to your stagger folder, typing in your terminal</p>
-<div class="highlight"><pre><span></span><code><span class="nb">cd</span> <span class="nv">$OSC_CSTAGGER</span>
-</code></pre></div>
-<p>and then</p>
-<div class="highlight"><pre><span></span><code>make
-</code></pre></div>
-<p>That would create the following six files:</p>
-<ul>
-<li>cstagger.pro</li>
-<li>cstagger.c</li>
-<li>cstagger.o</li>
-<li>init_stagger.o</li>
-<li>inverse.o</li>
-<li>cstagger.so</li>
-</ul>
-<p>which are necessary for stagger operations.</p>
-<p>After all this steps, create a IDL startup file.
-This file is going to be executed automatically each time IDL
-is started. For example, you can create it in your
-IDLWorkspace and then add a similar line in your .login file
-(in case of using tcsh) with the location:</p>
-<p><div class="highlight"><pre><span></span><code><span class="nb">export</span> <span class="nv">IDL_STARTUP</span><span class="o">=</span><span class="s2">&quot;/Users/yourname/IDLWorkspace85/startup.pro&quot;</span>
-</code></pre></div>
-Edit the startup.pro file to add the following line</p>
-<p><div class="highlight"><pre><span></span><code>.r $OSC_CSTAGGER<span class="o">/</span>cstagger
-</code></pre></div>
-whici will compile the Stagger routines each time you execute
-IDL. With all the information above, you should be able
-to use the IDL routines of Bifrost without any problem.</p>
-<p>I also have the following useful lines in startup.pro</p>
-<div class="highlight"><pre><span></span><code>br_select_idlparam, idlparam
-d<span class="o">=</span><span class="nb">obj_new</span>(<span class="s1">&#39;br_data&#39;</span>, idlparam)
-br_getsnapind, idlparam, snaps
-<span class="nb">PRINT</span>, <span class="s1">&#39;%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%&#39;</span>
-<span class="nb">PRINT</span>, <span class="s1">&#39; Project : &#39;</span>, idlparam, <span class="s1">&#39;  &#39;</span>, <span class="nb">strtrim</span>(<span class="nb">string</span>(<span class="nb">min</span>(snaps)),<span class="mi">2</span>), <span class="s1">&#39;-&#39;</span>,<span class="nb">strtrim</span>(<span class="nb">string</span>(<span class="nb">max</span>(snaps)),<span class="mi">2</span>)
-<span class="nb">PRINT</span>, <span class="s1">&#39;%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%&#39;</span>
-<span class="nb">PRINT</span>, &#39;
-</code></pre></div>
-<p>so everytime I run IDL within a folder containing a numerical experiment carried out with
-Bifrost, I get the object to load Bifrost variables (<code>d</code>), the name of the simulation
-(<code>idlparam</code>) and all the snapshots I have in that folder (<code>snaps</code>). Then I print
-on the screen some of that information.</p></div>
+<h1 id="bifrost">Bifrost</h1>
+<h2 id="read-a-snapshot-reproducibly">Read a snapshot reproducibly</h2>
+<p>For an existing simulation, record the run name, snapshot number, mesh, unit conversions and vertical coordinate convention. Keep the original mesh alongside every extracted subvolume.</p>
+<p>Check whether magnetic components are face-centered. Compute divergence on the native mesh and interpolate components to a common location for field-line tracing. Test a small slice before reading a full cube.</p>
+<p><a href="https://github.com/dnobrega/bifrost-proto">Related resource</a> · <a href="../codes/">Research software</a></p></div>
             </div>
         </div>
 
         <footer class="col-md-12">
             <hr>
-                <p>Copyright &copy; 2019 - 2022 Daniel Nobrega Siverio</p>
             <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
         </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
         <script>
             var base_url = "..",
                 shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
         </script>
-        <script src="../js/base.js" defer></script>
-        <script src="../search/main.js" defer></script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
 
         <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-lg">
         <div class="modal-content">
             <div class="modal-header">
                 <h4 class="modal-title" id="searchModalLabel">Search</h4>
-                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
                 <p>From here you can search these documents. Enter your search terms below.</p>
@@ -287,7 +190,7 @@ on the screen some of that information.</p></div>
         <div class="modal-content">
             <div class="modal-header">
                 <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
-                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
               <table class="table">
