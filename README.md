@@ -6,12 +6,12 @@ My research focuses on how magnetic flux emerging from the solar interior powers
 
 ## Academic website
 
-**[Visit my academic website →](https://dnobrega.github.io/DNS/)**
+**[Visit my academic website →](https://dnobrega.github.io/)**
 
-- [Research](https://dnobrega.github.io/DNS/)
-- [Curriculum Vitae](https://dnobrega.github.io/DNS/cv/)
-- [Publications](https://dnobrega.github.io/DNS/publications/)
-- [Research Software](https://dnobrega.github.io/DNS/codes/)
+- [Research](https://dnobrega.github.io/#research)
+- [Curriculum Vitae](https://dnobrega.github.io/Daniel_CV.pdf)
+- [Publications](https://dnobrega.github.io/#research)
+- [Research Software](https://dnobrega.github.io/#software)
 
 ## Research software
 
@@ -24,6 +24,8 @@ My research focuses on how magnetic flux emerging from the solar interior powers
 | [thinsynthesis-proto](https://github.com/dnobrega/thinsynthesis-proto) | Optically thin spectral synthesis |
 
 ## Repository contents
+
+[Technical guides](https://dnobrega.github.io/DNS/)
 
 | Directory | Contents |
 | --- | --- |
