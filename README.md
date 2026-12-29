@@ -1,26 +1,33 @@
-# DNS · Daniel Nóbrega-Siverio
+# Daniel Nóbrega-Siverio
 
-Solar physics research, analysis tools and observing guides.
+**Solar Physicist · CEA Paris-Saclay, France**
 
-[Research](https://dnobrega.github.io/DNS/) · [Academic CV](docs/cv.md) · [Selected papers](docs/publications.md) · [Software directory](docs/codes.md)
+My research focuses on how magnetic flux emerging from the solar interior powers coronal heating and eruptions. I combine radiative-MHD simulations, high-performance computing, machine learning, and space- and ground-based observations.
 
-Field-line tracing now lives in [fieldline-tracing-proto](https://github.com/dnobrega/fieldline-tracing-proto). Use that repository for new analyses.
+## Academic website
+
+**[Visit my academic website →](https://dnobrega.github.io/DNS/)**
+
+- [Research](https://dnobrega.github.io/DNS/)
+- [Curriculum Vitae](https://dnobrega.github.io/DNS/cv/)
+- [Publications](https://dnobrega.github.io/DNS/publications/)
+- [Research Software](https://dnobrega.github.io/DNS/codes/)
+
+## Research software
+
+| Repository | Description |
+| --- | --- |
+| [bifrost-proto](https://github.com/dnobrega/bifrost-proto) | High-performance analysis of Bifrost simulations |
+| [pluto-proto](https://github.com/dnobrega/pluto-proto) | High-performance analysis of PLUTO simulations |
+| [fieldline-tracing-proto](https://github.com/dnobrega/fieldline-tracing-proto) | Magnetic field-line tracing and diagnostics |
+| [nullfinder-proto](https://github.com/dnobrega/nullfinder-proto) | Magnetic null-point detection and classification |
+| [thinsynthesis-proto](https://github.com/dnobrega/thinsynthesis-proto) | Optically thin spectral synthesis |
+
+## Repository contents
 
 | Directory | Contents |
 | --- | --- |
-| dnspro | IDL routines |
-| dnspy | Python notebooks |
-| scripts | Command-line utilities |
-| docs | Academic profile and technical guides |
-
-## Preview the website
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements-docs.txt
-python -m mkdocs build --strict
-python -m mkdocs serve
-```
-
-Open http://127.0.0.1:8000/DNS/ and check the CV, publication links and PDF before deployment. Update the dated publication counts and regenerate the PDF whenever the CV changes.
+| `dnspro/` | IDL routines for solar physics |
+| `dnspy/` | Python analysis tools and notebooks |
+| `scripts/` | Command-line utilities |
+| `docs/` | Academic website and scientific documentation |
